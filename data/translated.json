@@ -1,0 +1,2438 @@
+[
+  {
+    "full_name": "walidboulanouar/freefall",
+    "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+    "stars": 18472,
+    "language": "Python",
+    "readme_excerpt": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Freefall is a voice and screen agent for macOS that works with any model: OpenAI, Anthropic, Google Gemini, OpenRouter or a model running on your own machine. It streams your screen and your voice, starts acting while you are still…",
+    "fetched_at": "2026-12-17T01:01:00.298Z",
+    "heat": 4,
+    "difficulty": 3,
+    "translation": {
+      "purpose": "用语音和屏幕控制苹果电脑",
+      "strengths": [
+        "支持多种大模型，包括本地运行的模型，选择灵活",
+        "边说话边操作，响应速度快，无需等待指令结束"
+      ],
+      "pitfalls": [
+        "仅支持苹果电脑系统，其他平台无法使用",
+        "需要持续传输屏幕画面，可能占用较多网络带宽"
+      ],
+      "install": [
+        {
+          "text": "从项目页面下载安装文件",
+          "explanation": "获取打包好的软件包，准备安装到电脑中"
+        },
+        {
+          "text": "配置模型连接信息",
+          "explanation": "设置你使用的大模型服务地址和密钥，让软件能连接上大脑"
+        }
+      ],
+      "terms": [
+        {
+          "term": "开源",
+          "explanation": "代码公开免费，任何人都可以查看、修改和使用"
+        },
+        {
+          "term": "智能体",
+          "explanation": "能根据指令自动执行任务的软件助手，这里指能看屏幕听懂话并操作电脑的程序"
+        },
+        {
+          "term": "本地模型",
+          "explanation": "运行在你自己电脑上的大模型，不联网也能用，数据更隐私"
+        }
+      ],
+      "tags": [
+        "能直接用"
+      ],
+      "what": "一个能用说话和看屏幕来操作 Mac 的开源语音助手，是 OpenAI Skydive 的开源替代。",
+      "canDo": "你对着它说话，它会看你的屏幕并直接帮你点击、操作应用。可以接 OpenAI、Anthropic、Google Gemini、OpenRouter 或跑在自己电脑上的模型。",
+      "audience": "用 macOS、想用语音和 AI 自动操作电脑的人；需要愿意配置模型和系统权限。",
+      "difficultyNote": "门槛在配置模型接口和授予屏幕、语音权限，还要把本地服务跑起来。",
+      "difficultyConfig": "需要 macOS，还要准备模型 API 密钥或本地模型；持续录屏和录音对性能和隐私设置都有要求。",
+      "difficultyInstall": "要装 Python 依赖、配置模型密钥并授予系统权限，全程偏命令行。"
+    }
+  },
+  {
+    "full_name": "ACE-Music/ACE-Music-V1-Flash",
+    "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+    "stars": 2943,
+    "language": "Python",
+    "readme_excerpt": "ACE Music V1 Flash Loop Is All You Need for SOTA Music Generation English · [简体中文](docs/i18n/zh/README.md) · [日本語](docs/i18n/ja/README.md) · [한국어](docs/i18n/ko/README.md) **ACE Music v1 Flash** is the edition of ACE Music v1 trained specifically for local inference; ACE Music v1 is ranked first on…",
+    "fetched_at": "2026-12-17T01:01:00.298Z",
+    "heat": 3,
+    "difficulty": 4,
+    "translation": {
+      "purpose": "用文字描述就能在自己电脑上生成整首歌曲",
+      "strengths": [
+        "完全在本地电脑上运行，生成的音乐数据不会上传到云端，保护隐私且无需担心网络延迟。",
+        "生成速度极快，甚至快于音乐播放的速度，意味着你可以几乎实时地听到生成的完整歌曲，不用漫长等待。",
+        "支持多种硬件和框架（如 Apple MLX、PyTorch、C++），无论是 Mac 还是 PC 用户，都能找到适合自己的部署方式。"
+      ],
+      "pitfalls": [
+        "对电脑硬件要求较高，因为这是一个 20 亿参数的大模型，普通低配电脑可能跑不动或速度很慢。",
+        "部署过程涉及 MLX、PyTorch、vLLM 或 C++ 等复杂技术栈，非专业程序员可能需要花费大量时间配置环境。",
+        "虽然速度快，但‘Flash’版本是专门针对本地推理训练的，可能在某些极端复杂的音乐生成任务上，效果略逊于云端完整版。"
+      ],
+      "install": [
+        {
+          "text": "检查你的计算机硬件是否满足最低要求（如 GPU 显存、内存大小）",
+          "explanation": "确认你的电脑配置能否跑得动这个 2B 参数的模型，避免下载后无法运行。"
+        },
+        {
+          "text": "克隆 ACE-Music/ACE-Music-V1-Flash 仓库",
+          "explanation": "从 GitHub 下载项目代码到你的本地电脑。"
+        },
+        {
+          "text": "安装依赖环境（如 PyTorch、vLLM 或 MLX）",
+          "explanation": "根据你使用的操作系统和硬件，安装运行模型所需的软件库和框架。"
+        },
+        {
+          "text": "下载模型权重文件",
+          "explanation": "获取模型的核心数据文件，这是模型‘大脑’所在，通常体积较大。"
+        },
+        {
+          "text": "运行推理脚本输入文本生成音乐",
+          "explanation": "执行代码，输入你喜欢的歌词或风格描述，开始生成歌曲。"
+        }
+      ],
+      "terms": [
+        {
+          "term": "MLX",
+          "explanation": "苹果专为 Apple Silicon（M1/M2/M3/M4 芯片）设计的机器学习框架，能让 Mac 电脑高效运行 AI 模型。",
+          "inProject": "在「ACE-Music-V1-Flash」这张卡里，它出现在「部署过程涉及 MLX、PyTorch、vLLM 或 C++ 等复杂技术栈，非专业程序员可能需要花费大量时间配置环境」，指的是苹果专为 Apple Silicon（M1/M2/M3/M4 芯片）设计的机器学习框架，能让 Mac 电脑高效运行 AI 模型。",
+          "impact": "不懂它，读「部署过程涉及 MLX、PyTorch、vLLM 或 C++ 等复杂技术栈，非专业程序员可能需要花费大量时间配置环境」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "PyTorch",
+          "explanation": "目前最流行的深度学习框架之一，大多数 AI 模型都是用它开发的，支持多种硬件。",
+          "inProject": "在「ACE-Music-V1-Flash」这张卡里，它出现在「部署过程涉及 MLX、PyTorch、vLLM 或 C++ 等复杂技术栈，非专业程序员可能需要花费大量时间配置环境」，指的是目前最流行的深度学习框架之一，大多数 AI 模型都是用它开发的，支持多种硬件。",
+          "impact": "不懂它，读「部署过程涉及 MLX、PyTorch、vLLM 或 C++ 等复杂技术栈，非专业程序员可能需要花费大量时间配置环境」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "vLLM",
+          "explanation": "一个专门用来加速大语言模型推理（运行）的工具，能让模型跑得更快、更省资源。",
+          "inProject": "在「ACE-Music-V1-Flash」这张卡里，它出现在「部署过程涉及 MLX、PyTorch、vLLM 或 C++ 等复杂技术栈，非专业程序员可能需要花费大量时间配置环境」，指的是一个专门用来加速大语言模型推理（运行）的工具，能让模型跑得更快、更省资源。",
+          "impact": "不懂它，读「部署过程涉及 MLX、PyTorch、vLLM 或 C++ 等复杂技术栈，非专业程序员可能需要花费大量时间配置环境」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "2B",
+          "explanation": "指模型参数量为 20 亿（Billion），参数越多通常模型越聪明，但需要的电脑性能也越高。",
+          "inProject": "在「ACE-Music-V1-Flash」这张卡里，它出现在「确认你的电脑配置能否跑得动这个 2B 参数的模型，避免下载后无法运行」，指的是指模型参数量为 20 亿（Billion），参数越多通常模型越聪明，但需要的电脑性能也越高。",
+          "impact": "不懂它，读「确认你的电脑配置能否跑得动这个 2B 参数的模型，避免下载后无法运行」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "C++",
+          "explanation": "一种编程语言",
+          "inProject": "在「ACE-Music-V1-Flash」这张卡里，它出现在「部署过程涉及 MLX、PyTorch、vLLM 或 C++ 等复杂技术栈，非专业程序员可能需要花费大量时间配置环境」，指的是一种编程语言。",
+          "impact": "不懂它，读「部署过程涉及 MLX、PyTorch、vLLM 或 C++ 等复杂技术栈，非专业程序员可能需要花费大量时间配置环境」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "Mac",
+          "explanation": "苹果电脑",
+          "inProject": "在「ACE-Music-V1-Flash」这张卡里，它出现在「支持多种硬件和框架（如 Apple MLX、PyTorch、C++），无论是 Mac 还是 PC 用户，都能找到适合自己」，指的是苹果电脑。",
+          "impact": "不懂它，读「支持多种硬件和框架（如 Apple MLX、PyTorch、C++），无论是 Mac 还是 PC 用户，都能找到适合自己」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "PC",
+          "explanation": "个人电脑",
+          "inProject": "在「ACE-Music-V1-Flash」这张卡里，它出现在「支持多种硬件和框架（如 Apple MLX、PyTorch、C++），无论是 Mac 还是 PC 用户，都能找到适合自己」，指的是个人电脑。",
+          "impact": "不懂它，读「支持多种硬件和框架（如 Apple MLX、PyTorch、C++），无论是 Mac 还是 PC 用户，都能找到适合自己」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "Flash",
+          "explanation": "轻快版",
+          "inProject": "在「ACE-Music-V1-Flash」这张卡里，它出现在「虽然速度快，但‘Flash’版本是专门针对本地推理训练的，可能在某些极端复杂的音乐生成任务上，效果略逊于云端完整版」，指的是轻快版。",
+          "impact": "不懂它，读「虽然速度快，但‘Flash’版本是专门针对本地推理训练的，可能在某些极端复杂的音乐生成任务上，效果略逊于云端完整版」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "模型",
+          "explanation": "人工智能的“大脑”，决定它怎么理解和回答",
+          "inProject": "在「ACE-Music-V1-Flash」这张卡里，它出现在「根据你使用的操作系统和硬件，安装运行模型所需的软件库和框架」，指的是人工智能的“大脑”，决定它怎么理解和回答。",
+          "impact": "不懂它，读「根据你使用的操作系统和硬件，安装运行模型所需的软件库和框架」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "部署",
+          "explanation": "把软件装到能长期运行的地方",
+          "inProject": "在「ACE-Music-V1-Flash」这张卡里，它出现在「部署过程涉及 MLX、PyTorch、vLLM 或 C++ 等复杂技术栈，非专业程序员可能需要花费大量时间配置环境」，指的是把软件装到能长期运行的地方。",
+          "impact": "不懂它，读「部署过程涉及 MLX、PyTorch、vLLM 或 C++ 等复杂技术栈，非专业程序员可能需要花费大量时间配置环境」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "框架",
+          "explanation": "搭软件用的半成品骨架",
+          "inProject": "在「ACE-Music-V1-Flash」这张卡里，它出现在「根据你使用的操作系统和硬件，安装运行模型所需的软件库和框架」，指的是搭软件用的半成品骨架。",
+          "impact": "不懂它，读「根据你使用的操作系统和硬件，安装运行模型所需的软件库和框架」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "依赖",
+          "explanation": "程序运行前必须先装好的其他软件",
+          "inProject": "在「ACE-Music-V1-Flash」这张卡里，它属于项目用到的技术背景，指的是程序运行前必须先装好的其他软件。",
+          "impact": "不懂它，卡片里的技术背景会接不上，但不影响照着步骤操作。"
+        },
+        {
+          "term": "大模型",
+          "explanation": "参数很多、能力较强的 AI 模型",
+          "inProject": "在「ACE-Music-V1-Flash」这张卡里，它出现在「对电脑硬件要求较高，因为这是一个 20 亿参数的大模型，普通低配电脑可能跑不动或速度很慢」，指的是参数很多、能力较强的 AI 模型。",
+          "impact": "不懂它，读「对电脑硬件要求较高，因为这是一个 20 亿参数的大模型，普通低配电脑可能跑不动或速度很慢」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "推理",
+          "explanation": "模型根据输入算出结果的过程",
+          "inProject": "在「ACE-Music-V1-Flash」这张卡里，它出现在「虽然速度快，但‘Flash’版本是专门针对本地推理训练的，可能在某些极端复杂的音乐生成任务上，效果略逊于云端完整版」，指的是模型根据输入算出结果的过程。",
+          "impact": "不懂它，读「虽然速度快，但‘Flash’版本是专门针对本地推理训练的，可能在某些极端复杂的音乐生成任务上，效果略逊于云端完整版」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "Apple",
+          "explanation": "苹果公司",
+          "inProject": "在「ACE-Music-V1-Flash」这张卡里，它出现在「支持多种硬件和框架（如 Apple MLX、PyTorch、C++），无论是 Mac 还是 PC 用户，都能找到适合自己」，指的是苹果公司。",
+          "impact": "不懂它，读「支持多种硬件和框架（如 Apple MLX、PyTorch、C++），无论是 Mac 还是 PC 用户，都能找到适合自己」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "AI",
+          "explanation": "人工智能，让电脑模拟人做判断和创作的技术",
+          "inProject": "在「ACE-Music-V1-Flash」这张卡里，它出现在「有一台性能不错的电脑、想试 AI 做音乐又在意隐私的人」，指的是人工智能，让电脑模拟人做判断和创作的技术。",
+          "impact": "不懂它，读「有一台性能不错的电脑、想试 AI 做音乐又在意隐私的人」这句时会卡住，也看不懂作者为什么这么建议。"
+        }
+      ],
+      "tags": [
+        "能直接用"
+      ],
+      "what": "这是一个能在自己电脑上把一句话变成整首歌的人工智能[[模型]]。",
+      "canDo": "输入文字描述，它会生成带人声和伴奏的完整歌曲。因为全部在本机运行，作品不会上传到云端。生成速度快到可以边生成边听，不用漫长等待。",
+      "audience": "有一台性能不错的电脑、想试 AI 做音乐又在意隐私的人。",
+      "difficultyNote": "模型本身很大，硬件和安装两头都可能卡住。",
+      "difficultyConfig": "对[[显卡]]和内存要求高，20 亿[[参数]]的模型低配机器跑不动。",
+      "difficultyInstall": "要装 [[PyTorch]] 等[[依赖]]、下载模型文件再跑脚本，对非程序员偏折腾。"
+    }
+  },
+  {
+    "full_name": "saadkamal/opensky",
+    "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+    "stars": 2923,
+    "language": "JavaScript",
+    "readme_excerpt": "**Opensky is a free AI desktop agent for macOS, Windows and Linux.** Tell it what to do by voice or text. It can open apps, point to buttons, click, scroll and type across windows. Use ChatGPT through Codex, stream your screen with Gemini Live or [run offline with Ollama and…",
+    "fetched_at": "2026-12-17T01:01:00.298Z",
+    "heat": 3,
+    "difficulty": 1,
+    "translation": {
+      "purpose": "用语音或文字指挥电脑完成日常操作",
+      "strengths": [
+        "支持主流操作系统，无需额外硬件即可使用",
+        "既能联网使用大模型，也能离线运行保护隐私",
+        "能模拟鼠标点击和键盘输入，自动化程度高"
+      ],
+      "pitfalls": [
+        "离线模式需要下载较大模型文件，占用存储空间",
+        "复杂指令可能识别不准，需多次尝试调整",
+        "依赖特定语音识别服务，网络波动会影响体验"
+      ],
+      "install": [
+        {
+          "text": "从项目主页下载对应系统安装包",
+          "explanation": "根据你的电脑类型选择文件并保存"
+        },
+        {
+          "text": "运行安装程序并授予权限",
+          "explanation": "允许软件读取屏幕和控制鼠标键盘"
+        },
+        {
+          "text": "配置语音识别服务或离线模型",
+          "explanation": "选择使用在线服务还是本地离线运行"
+        }
+      ],
+      "terms": [
+        {
+          "term": "桌面代理",
+          "explanation": "一个能像人一样操作电脑界面的智能助手程序"
+        },
+        {
+          "term": "离线运行",
+          "explanation": "不连接互联网，在本地电脑上处理数据的方式"
+        },
+        {
+          "term": "语音识别",
+          "explanation": "把人说出的话转换成文字的技术"
+        }
+      ],
+      "tags": [
+        "能直接用"
+      ],
+      "what": "这是一个能用语音或文字指挥电脑完成日常操作的免费桌面助手。",
+      "canDo": "你只需说出或输入指令，它就能自动打开软件、点击按钮、滚动页面和输入文字。支持连接在线大模型实时处理任务，也能切换离线模式保护隐私。跨窗口操作流畅，适合处理重复性电脑工作。",
+      "audience": "希望用语音或文字简化电脑操作、不想学习复杂自动化脚本的普通用户。",
+      "difficultyNote": "整体上手简单，难点在于离线模式需手动下载模型文件以及授予屏幕与输入控制权限。",
+      "difficultyConfig": "支持 macOS、Windows 和 Linux 系统；离线运行需预留较大硬盘空间存放模型文件；联网模式需稳定网络及大模型账号。",
+      "difficultyInstall": "提供图形化安装包，下载后双击运行并按提示授权屏幕与输入权限即可，无需命令行或编译环境。"
+    },
+    "translation_fields_pending": true
+  },
+  {
+    "full_name": "anomalyco/blood",
+    "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
+    "stars": 2269,
+    "language": "none",
+    "readme_excerpt": "A safe systems programming language with **zero `unsafe`**, typed effects, ownership & value semantics, and a self-hosting compiler. While we finish the final compiler cleanup for open source, five pure-Blood, zero-`unsafe` CLI replacements are live today for macOS and Linux (and Windows on…",
+    "fetched_at": "2026-12-17T01:01:00.298Z",
+    "heat": 3,
+    "difficulty": 5,
+    "translation": {
+      "purpose": "写系统软件时不容易出内存错误的新语言",
+      "strengths": [
+        "号称从设计上就杜绝越界读写这类危险操作",
+        "编译器能自己编译自己，说明语言已能独立工作",
+        "附带的几个命令行小工具现在就能直接试用"
+      ],
+      "pitfalls": [
+        "正式版编译器还没开放，眼下只能先试配套工具",
+        "新语言用的人少，遇到问题不好找人问",
+        "要自己动手编译源码，对新手偏难"
+      ],
+      "install": [
+        {
+          "text": "先装好它依赖的开发工具",
+          "explanation": "这门语言靠已有的成熟开发工具来编译，官网提供各系统安装包"
+        },
+        {
+          "text": "下载项目源码",
+          "explanation": "从项目页把全部代码取到本地"
+        },
+        {
+          "text": "编译出能用的程序",
+          "explanation": "用附带的构建脚本把源码变成可运行文件"
+        }
+      ],
+      "terms": [
+        {
+          "term": "系统软件",
+          "explanation": "贴近硬件、给其他软件打底的程序，比如操作系统和驱动",
+          "inProject": "在「blood」这张卡里，它出现在「写系统软件时不容易出内存错误的新语言」，指的是贴近硬件、给其他软件打底的程序，比如操作系统和驱动。",
+          "impact": "不懂它，读「写系统软件时不容易出内存错误的新语言」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "内存",
+          "explanation": "电脑临时存放正在运行的数据的地方",
+          "inProject": "在「blood」这张卡里，它出现在「写系统软件时不容易出内存错误的新语言」，指的是电脑临时存放正在运行的数据的地方。",
+          "impact": "不懂它，读「写系统软件时不容易出内存错误的新语言」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "越界读写",
+          "explanation": "程序读了不该读的内存位置，轻则崩溃重则出安全漏洞",
+          "inProject": "在「blood」这张卡里，它出现在「号称从设计上就杜绝越界读写这类危险操作」，指的是程序读了不该读的内存位置，轻则崩溃重则出安全漏洞。",
+          "impact": "不懂它，读「号称从设计上就杜绝越界读写这类危险操作」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "编译器",
+          "explanation": "把程序员写的代码翻译成电脑能直接运行的程序",
+          "inProject": "在「blood」这张卡里，它出现在「编译器能自己编译自己，说明语言已能独立工作」，指的是把程序员写的代码翻译成电脑能直接运行的程序。",
+          "impact": "不懂它，读「编译器能自己编译自己，说明语言已能独立工作」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "命令行",
+          "explanation": "在黑色窗口里打字操作电脑的方式",
+          "inProject": "在「blood」这张卡里，它出现在「附带的几个命令行小工具现在就能直接试用」，指的是在黑色窗口里打字操作电脑的方式。",
+          "impact": "不懂它，读「附带的几个命令行小工具现在就能直接试用」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "源码",
+          "explanation": "程序员写的原始代码文件",
+          "inProject": "在「blood」这张卡里，它出现在「要自己动手编译源码，对新手偏难」，指的是程序员写的原始代码文件。",
+          "impact": "不懂它，读「要自己动手编译源码，对新手偏难」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "编译",
+          "explanation": "把代码翻译成电脑能运行的程序这一步",
+          "inProject": "在「blood」这张卡里，它出现在「要自己动手编译源码，对新手偏难」，指的是把代码翻译成电脑能运行的程序这一步。",
+          "impact": "不懂它，读「要自己动手编译源码，对新手偏难」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "unsafe",
+          "explanation": "Rust 中的不安全特性，允许编写低级别的代码，但可能导致安全问题",
+          "inProject": "在「blood」这张卡里，unsafe 指那种绕过安全检查、直接操作内存的写法；blood 的目标是零 unsafe，也就是语言本身不提供这种写法，所以正文说它从设计上杜绝越界读写。",
+          "impact": "不懂 unsafe，就看不懂 blood 为什么把“零 unsafe”当卖点，也分不清它和普通系统编程语言在安全上的差别。"
+        }
+      ],
+      "tags": [
+        "能直接用"
+      ],
+      "what": "这是一门新的[[系统软件]]编程语言，主打从设计上避免[[内存]]出错。",
+      "canDo": "用它写底层程序时，[[编译器]]会挡住[[越界读写]]这类常见错误。它自己的编译器已经能自己编译自己，说明语言能独立工作。官方还附了几个[[命令行]]小工具，现在就能试用。",
+      "audience": "懂一点编程、关心程序安全和底层开发的人；新手不适合拿它入门。",
+      "difficultyNote": "语言还在完善，真正的门槛是要自己[[编译]][[源码]]。",
+      "difficultyConfig": "无明显配置门槛，普通电脑能编译它的小工具。",
+      "difficultyInstall": "先装好它依赖的开发工具，再下载[[源码]]编译，步骤不多但要会用[[命令行]]。"
+    }
+  },
+  {
+    "full_name": "petergpt/cpp-3d-styles",
+    "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
+    "stars": 2106,
+    "language": "C++",
+    "readme_excerpt": "**[Browse all 630 styles on ChatGPT Sites](https://cpp-3d-styles.petergostev.chatgpt.site/)** · [Explore 15 longer films](films/README.md) · [Watch the 20-second demo](https://github.com/petergpt/cpp-3d-styles/releases/download/v1.0.0/demo.mp4) Coding agents are surprisingly good at making 3D films…",
+    "fetched_at": "2026-12-17T01:01:00.298Z",
+    "heat": 3,
+    "difficulty": 4,
+    "translation": {
+      "purpose": "照着范例做出属于自己的三维动画短片",
+      "strengths": [
+        "自带六百多种画面风格，挑一个就能改",
+        "每个范例都配可运行代码，不用从零开始",
+        "有成品短片和演示视频，先看效果再动手"
+      ],
+      "pitfalls": [
+        "要会一点编程才能把范例改成自己的场景",
+        "生成动画很吃电脑性能，配置低要等很久",
+        "风格偏实验性，不适合直接当商业片用"
+      ],
+      "install": [
+        {
+          "text": "打开项目页挑风格",
+          "explanation": "先浏览六百多种风格清单，找到想要的效果"
+        },
+        {
+          "text": "下载对应范例代码",
+          "explanation": "把项目文件和示例取到本地"
+        },
+        {
+          "text": "用工具把代码变成程序",
+          "explanation": "借助编译工具生成能运行的文件"
+        },
+        {
+          "text": "运行并渲染出画面",
+          "explanation": "程序逐帧算出图像，最后合成视频"
+        }
+      ],
+      "terms": [
+        {
+          "term": "三维动画",
+          "explanation": "在电脑里搭出有长宽高的场景并让它动起来",
+          "inProject": "在「cpp-3d-styles」这张卡里，它出现在「照着范例做出属于自己的三维动画短片」，指的是在电脑里搭出有长宽高的场景并让它动起来。",
+          "impact": "不懂它，读「照着范例做出属于自己的三维动画短片」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "渲染",
+          "explanation": "电脑把场景一步步算成一张张画面的过程",
+          "inProject": "在「cpp-3d-styles」这张卡里，它属于项目用到的技术背景，指的是电脑把场景一步步算成一张张画面的过程。",
+          "impact": "不懂它，卡片里的技术背景会接不上，但不影响照着步骤操作。"
+        },
+        {
+          "term": "编译",
+          "explanation": "把代码翻译成电脑能运行的程序",
+          "inProject": "在「cpp-3d-styles」这张卡里，它出现在「借助编译工具生成能运行的文件」，指的是把代码翻译成电脑能运行的程序。",
+          "impact": "不懂它，读「借助编译工具生成能运行的文件」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "代码",
+          "explanation": "程序员写给电脑看的一串指令",
+          "inProject": "在「cpp-3d-styles」这张卡里，它出现在「每个范例都配可运行代码，不用从零开始」，指的是程序员写给电脑看的一串指令。",
+          "impact": "不懂它，读「每个范例都配可运行代码，不用从零开始」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "C++",
+          "explanation": "一种运行速度快、常用于游戏和三维程序的编程语言",
+          "inProject": "在「cpp-3d-styles」这张卡里，它出现在「会一点 C++、想做三维动画短片或者练手的人」，指的是一种运行速度快、常用于游戏和三维程序的编程语言。",
+          "impact": "不懂它，读「会一点 C++、想做三维动画短片或者练手的人」这句时会卡住，也看不懂作者为什么这么建议。"
+        }
+      ],
+      "tags": [
+        "能学习",
+        "能直接用"
+      ],
+      "what": "这是一个三维动画范例库，把六百多种画面风格做成了可以照着改的 [[C++]] [[代码]]。",
+      "canDo": "你可以挑一个喜欢的风格，研究它的镜头和光效，再把代码改成自己的场景。仓库还附了 15 部更长的短片和一个 20 秒演示，先看效果再动手。",
+      "audience": "会一点 C++、想做三维动画短片或者练手的人。",
+      "difficultyNote": "代码可以照着改，真正吃的是[[渲染]]时的电脑性能。",
+      "difficultyConfig": "生成动画很吃电脑性能，配置低要等很久。",
+      "difficultyInstall": "下载范例后先[[编译]]成程序，再运行[[渲染]]出画面；步骤清楚，但要会一点命令行。"
+    }
+  },
+  {
+    "full_name": "lostfnm/hotd0g",
+    "description": "",
+    "stars": 2003,
+    "language": "Objective-C",
+    "readme_excerpt": "Hotd0g is a sandbox escape for iOS 15.0 to 27.3 (RC). (Note: as of writing, Hotd0g is a 0 day. This section will be updated once it is finally fixed.) Hotd0g can read and write the following roots and anything mobile owned under them (excluding Keychain, TCC and live Health)…",
+    "fetched_at": "2026-12-17T01:01:00.298Z",
+    "heat": 3,
+    "difficulty": 4,
+    "translation": {
+      "purpose": "让苹果手机突破沙盒限制",
+      "strengths": [
+        "无需解锁系统即可访问受保护文件。",
+        "兼容从旧版本到最新版本的多个系统。"
+      ],
+      "pitfalls": [
+        "使用后可能导致设备不稳定或数据丢失。",
+        "属于未修补漏洞，随时可能被官方封堵。",
+        "操作需要较高的技术门槛，普通用户难以完成。"
+      ],
+      "install": [
+        {
+          "text": "下载并解压项目",
+          "explanation": "从项目页取压缩包，解压到电脑的一个文件夹"
+        },
+        {
+          "text": "准备对应版本的 iPhone",
+          "explanation": "确认设备系统在 iOS 15.0–27.3 范围内"
+        },
+        {
+          "text": "用数据线连接电脑",
+          "explanation": "把 iPhone 连上电脑，让终端能识别设备"
+        },
+        {
+          "text": "在终端运行脚本",
+          "explanation": "按说明执行脚本完成读写；动手前先备份数据"
+        }
+      ],
+      "terms": [
+        {
+          "term": "iOS",
+          "explanation": "苹果手机使用的操作系统",
+          "inProject": "在「hotd0g」这张卡里，它出现在「一个针对 iOS 15.0–27.3 的沙盒逃逸工具」，指的是苹果手机使用的操作系统。",
+          "impact": "不懂它，就不知道自己手机系统版本是否在支持范围内。"
+        },
+        {
+          "term": "沙盒",
+          "explanation": "系统给每个应用划定的专属活动区域，应用只能在自己的区域里读写文件",
+          "inProject": "在「hotd0g」这张卡里，它出现在「一个针对 iOS 15.0–27.3 的沙盒逃逸工具」，指的是系统给每个应用划定的专属活动区域。",
+          "impact": "不懂它，就不明白这个工具到底突破了什么限制。"
+        },
+        {
+          "term": "沙盒逃逸",
+          "explanation": "绕过沙盒限制、访问原本无权访问的文件",
+          "inProject": "在「hotd0g」这张卡里，它出现在「沙盒逃逸工具」，指的是绕过沙盒限制、访问原本无权访问的文件。",
+          "impact": "不懂它，就把这个工具当成普通文件管理器，低估了风险。"
+        },
+        {
+          "term": "根目录",
+          "explanation": "文件系统最顶层的位置，权限最高",
+          "inProject": "在「hotd0g」这张卡里，它出现在「读取和写入系统根目录」，指的是文件系统最顶层、权限最高的位置。",
+          "impact": "不懂它，就不理解为什么它能改到系统级文件。"
+        },
+        {
+          "term": "钥匙串",
+          "explanation": "苹果系统保存密码和密钥的地方",
+          "inProject": "在「hotd0g」这张卡里，它出现在「钥匙串、TCC 权限记录和实时健康数据除外」，指的是苹果系统保存密码和密钥的地方。",
+          "impact": "不懂它，会误以为所有隐私数据都能被读走。"
+        },
+        {
+          "term": "TCC",
+          "explanation": "苹果的隐私权限记录，管理哪些应用能访问相机、麦克风等",
+          "inProject": "在「hotd0g」这张卡里，它出现在「钥匙串、TCC 权限记录和实时健康数据除外」，指的是苹果记录应用隐私权限的机制。",
+          "impact": "不懂它，就不知道为什么这部分数据不在可读写范围内。"
+        },
+        {
+          "term": "终端",
+          "explanation": "用输入命令来操作电脑的窗口",
+          "inProject": "在「hotd0g」这张卡里，它出现在「再在终端运行脚本」，指的是用输入命令来操作电脑的窗口。",
+          "impact": "不懂它，就不知道脚本该在哪里执行。"
+        },
+        {
+          "term": "漏洞",
+          "explanation": "系统里没被修好的安全缺陷",
+          "inProject": "在「hotd0g」这张卡里，它出现在「属于未修补漏洞，随时可能被官方封堵」，指的是系统里还没被修好的安全缺陷。",
+          "impact": "不懂它，就不理解为什么系统一更新这个工具可能就失效。"
+        },
+        {
+          "term": "脚本",
+          "explanation": "一段按顺序自动执行命令的小程序",
+          "inProject": "在「hotd0g」这张卡里，它出现在「在终端运行脚本」，指的是按说明执行、完成文件读写的命令文件。",
+          "impact": "不懂它，就不知道连上手机后具体要跑什么。"
+        }
+      ],
+      "tags": [
+        "能直接用"
+      ],
+      "what": "一个针对 iOS 15.0–27.3 的沙盒逃逸工具，能让程序读写系统原本不让碰的文件。",
+      "canDo": "它可以读取和写入系统根目录以及 mobile 用户下的文件，比如导出应用数据；钥匙串、TCC 权限记录和实时健康数据除外。",
+      "audience": "做 iOS 安全研究、需要访问系统文件的技术人员；普通用户风险较大，不建议尝试。",
+      "difficultyNote": "难在要理解 iOS 沙盒机制，并用脚本连接设备操作，还可能触发系统不稳定。",
+      "difficultyConfig": "需要一台电脑、对应版本的 iOS 设备、数据线和终端环境；这属于未修补漏洞，系统更新后可能失效。",
+      "difficultyInstall": "下载并解压项目，把 iPhone 连到电脑，再在终端运行脚本；动手前建议先备份数据。"
+    }
+  },
+  {
+    "full_name": "lymvista/DeskDive",
+    "description": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+    "stars": 1167,
+    "language": "Rust",
+    "readme_excerpt": "**16.3 MB native Rust open-source alternative to OpenAI Skydive. Millisecond local clicks with any model.** English | 简体中文 Live X11 capture driving Google Chrome + Excalidraw: click-through HUD excluded from capture frames, explicit `Confirm action?` gate on canvas reset, `10.74 ms` Stop ack, and…",
+    "fetched_at": "2026-12-17T01:01:00.298Z",
+    "heat": 3,
+    "difficulty": 1,
+    "translation": {
+      "purpose": "提供命令行工具，帮你自动化操作",
+      "strengths": [
+        "在 GitHub 已获得 1167 颗星，受到不少关注",
+        "项目开源免费，可以自行查看和修改代码",
+        "使用 Rust 编写，源码公开可查"
+      ],
+      "pitfalls": [
+        "项目说明以英文为主，中文用户需要借助翻译阅读"
+      ],
+      "install": [
+        {
+          "text": "打开项目主页",
+          "explanation": "在 GitHub 查看项目说明"
+        },
+        {
+          "text": "按 README 说明安装",
+          "explanation": "照着文档准备运行环境"
+        }
+      ],
+      "terms": [],
+      "what": "一个 16 MB 的 Rust 原生命令行工具，能毫秒级抓取屏幕并配合任意 AI 模型自动化操作",
+      "canDo": "它可以在 Linux、Windows、macOS 上以毫秒级速度捕获屏幕画面，并将画面传给 DeepSeek、Gemini Live、Ollama 或本地模型，由模型决定点击、输入等操作。提供命令行接口，适合编写自动化脚本。支持云端模型和完全离线的本地模型。",
+      "audience": "熟悉命令行、想用 AI 驱动界面自动化的开发者或高级用户。",
+      "difficultyNote": "难点在于配置屏幕捕获权限和接入 AI 模型（需 API Key 或本地模型文件）。",
+      "difficultyConfig": "需在 Linux/Windows/macOS 上运行，且系统允许屏幕录制权限；使用云模型需对应 API Key，离线模型需预留模型文件存储空间。",
+      "difficultyInstall": "从 GitHub Releases 下载对应平台的二进制文件，赋予执行权限后直接在终端运行；如需自行编译则需安装 Rust 工具链并执行 cargo build。"
+    },
+    "translation_fallback": true,
+    "translation_error": "lymvista/DeskDive 超时（45s）",
+    "translation_fields_pending": true
+  },
+  {
+    "full_name": "51bodila/awesome-chatgpt-trading",
+    "description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
+    "stars": 1152,
+    "language": "Python",
+    "readme_excerpt": "**Two paths in one repo: learn quant trading from zero, or trade now with a team of trading agents and GPT-6.3 Astra as the brain. Works with ChatGPT and Codex.** **[🗺️ Learning map](learning-map/README.md)** &nbsp;·&nbsp; **[📈 Strategies](strategies/README.md)** &nbsp;·&nbsp; **[🧪…",
+    "fetched_at": "2026-12-17T01:01:00.298Z",
+    "heat": 3,
+    "difficulty": 4,
+    "translation": {
+      "purpose": "让你零基础学会交易，或让助手帮你交易",
+      "strengths": [
+        "无需编程基础，即可通过图形界面学习交易知识",
+        "提供安全的虚拟环境，让你可以免费试验交易策略"
+      ],
+      "pitfalls": [
+        "单纯依赖自动建议可能忽略个人风险偏好，需谨慎把控",
+        "配置某些功能可能需要获取并输入技术凭证，有一定学习成本"
+      ],
+      "install": [
+        {
+          "text": "克隆仓库并装 Python 依赖",
+          "explanation": "把代码取到本地，用包管理工具装上运行库"
+        },
+        {
+          "text": "配置模型和 ChatGPT/Codex",
+          "explanation": "按说明填好模型接口信息，让 AI 代理能工作"
+        },
+        {
+          "text": "注册 Alpaca 并填 API 密钥",
+          "explanation": "开通模拟盘或实盘账户，把密钥写进配置"
+        },
+        {
+          "text": "运行回测或交易脚本",
+          "explanation": "先跑回测看策略表现，再决定是否模拟或实盘"
+        }
+      ],
+      "terms": [
+        {
+          "term": "量化交易",
+          "explanation": "用数学模型和程序按规则自动买卖",
+          "inProject": "在「awesome-chatgpt-trading」这张卡里，它出现在「你可以从零学量化交易」，指的是用数学模型和程序按规则自动买卖。",
+          "impact": "不懂它，就不知道这个仓库教的到底是什么交易方式。"
+        },
+        {
+          "term": "AI 代理",
+          "explanation": "能自己分工、调用工具完成任务的 AI 程序",
+          "inProject": "在「awesome-chatgpt-trading」这张卡里，它出现在「让一组 AI 代理帮你做回测、多空辩论」，指的是能自己分工、调用工具完成任务的 AI 程序。",
+          "impact": "不懂它，就看不懂所谓“一组 AI 帮你交易”是怎么运作的。"
+        },
+        {
+          "term": "回测",
+          "explanation": "用历史数据检验一套交易策略过去表现如何",
+          "inProject": "在「awesome-chatgpt-trading」这张卡里，它出现在「让一组 AI 代理帮你做回测」，指的是用历史数据检验交易策略过去的表现。",
+          "impact": "不懂它，就不知道在真金白银交易前该怎么先验证策略。"
+        },
+        {
+          "term": "多空辩论",
+          "explanation": "让看涨和看跌两方 AI 互相反驳，帮助判断",
+          "inProject": "在「awesome-chatgpt-trading」这张卡里，它出现在「多空辩论」，指的是让看涨和看跌两方 AI 互相反驳来辅助决策。",
+          "impact": "不懂它，就看不明白这个项目里“委员会”式的判断流程。"
+        },
+        {
+          "term": "Alpaca",
+          "explanation": "一家提供模拟盘和实盘交易接口的券商",
+          "inProject": "在「awesome-chatgpt-trading」这张卡里，它出现在「在 Alpaca 上模拟或实盘交易」，指的是一家提供交易接口的券商平台。",
+          "impact": "不懂它，就不知道怎么把 AI 的判断接到真实或模拟交易上。"
+        },
+        {
+          "term": "模拟盘",
+          "explanation": "用虚拟资金按真实行情练习交易",
+          "inProject": "在「awesome-chatgpt-trading」这张卡里，它出现在「模拟或实盘交易」，指的是用虚拟资金按真实行情练习交易。",
+          "impact": "不懂它，就可能跳过练手直接上真钱，风险很大。"
+        },
+        {
+          "term": "实盘",
+          "explanation": "用真钱在真实市场里交易",
+          "inProject": "在「awesome-chatgpt-trading」这张卡里，它出现在「模拟或实盘交易」，指的是用真钱在真实市场里交易。",
+          "impact": "不懂它，就分不清哪些操作会真的动到自己的钱。"
+        },
+        {
+          "term": "API 密钥",
+          "explanation": "调用券商或模型服务时用来证明身份的密码串",
+          "inProject": "在「awesome-chatgpt-trading」这张卡里，它出现在「注册 Alpaca 并配置 API 密钥」，指的是调用券商或模型服务时用来证明身份的密码串。",
+          "impact": "不懂它，就卡在怎么让程序获得交易和模型权限这一步。"
+        }
+      ],
+      "tags": [
+        "能赚钱",
+        "能学习"
+      ],
+      "what": "一个把量化交易学习路线和 AI 交易代理放在同一个仓库里的开源项目。",
+      "canDo": "你可以从零学量化交易，也可以让一组 AI 代理帮你做回测、多空辩论，并在 Alpaca 上模拟或实盘交易；能配合 ChatGPT 和 Codex 使用。",
+      "audience": "想入门量化交易、又愿意用 AI 辅助的人；需要懂一点 Python 和交易常识。",
+      "difficultyNote": "门槛在理解量化策略和交易风险，再把 AI 代理和券商接口接通。",
+      "difficultyConfig": "需要 Python 环境；模拟盘或实盘要注册 Alpaca 并配置 API 密钥，回测比较吃电脑性能。",
+      "difficultyInstall": "克隆仓库、装 Python 依赖，按说明配置模型和 Alpaca 密钥后运行脚本；偏命令行。"
+    }
+  },
+  {
+    "full_name": "huami1314/Facet",
+    "description": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
+    "stars": 1139,
+    "language": "Swift",
+    "readme_excerpt": "Facet English · 简体中文 An iOS customization utility for Wallet card artwork, custom app icons, app badges, status bar overrides, camera switches, system tweaks, call recording tones, Shortcuts, and Control Center widgets. Supports **iOS 16.0–27.3 RC**. Developed by…",
+    "fetched_at": "2026-12-17T01:01:00.298Z",
+    "heat": 3,
+    "difficulty": 2,
+    "translation": {
+      "purpose": "让苹果系统钱包卡片、状态栏和系统界面可自定义",
+      "strengths": [
+        "它能一次性修改钱包卡片图案、应用图标、角标和状态栏样式。",
+        "无需越狱即可在支持的系统版本上直接使用。",
+        "界面简洁，操作只需点击几下即可生效。"
+      ],
+      "pitfalls": [
+        "仅支持特定版本的苹果系统，旧版或最新版可能无法运行。",
+        "部分高级功能需要较高的系统权限，可能导致设备不稳定。",
+        "使用后可能影响系统自动更新，需手动处理。"
+      ],
+      "install": [
+        {
+          "text": "下载对应版本的程序",
+          "explanation": "按你的 iOS 版本从项目页取安装包"
+        },
+        {
+          "text": "安装到 iPhone",
+          "explanation": "按说明把工具装到设备上"
+        },
+        {
+          "text": "授予所需权限",
+          "explanation": "在系统设置里允许它修改外观、使用相机等"
+        },
+        {
+          "text": "按需开启定制项",
+          "explanation": "在工具里打开钱包卡面、状态栏、图标等开关"
+        }
+      ],
+      "terms": [
+        {
+          "term": "iOS",
+          "explanation": "苹果手机使用的操作系统",
+          "inProject": "在「Facet」这张卡里，它出现在「支持 iOS 16.0–27.3 RC」，指的是苹果手机使用的操作系统。",
+          "impact": "不懂它，就不知道自己手机版本是否被支持。"
+        },
+        {
+          "term": "钱包卡面",
+          "explanation": "iPhone 钱包应用里卡片显示的那张图",
+          "inProject": "在「Facet」这张卡里，它出现在「能改钱包卡面、状态栏和图标等系统外观」，指的是 iPhone 钱包应用里卡片显示的那张图。",
+          "impact": "不懂它，就不知道这个工具能换掉哪里的图案。"
+        },
+        {
+          "term": "状态栏",
+          "explanation": "手机顶部显示时间、电量和信号的那一条",
+          "inProject": "在「Facet」这张卡里，它出现在「能改钱包卡面、状态栏和图标等系统外观」，指的是手机顶部显示时间、电量和信号的那一条。",
+          "impact": "不懂它，就找不到它所说的“改状态栏”是改哪里。"
+        },
+        {
+          "term": "应用图标",
+          "explanation": "手机桌面上代表每个应用的图案",
+          "inProject": "在「Facet」这张卡里，它出现在「自定义应用图标和角标」，指的是手机桌面上代表每个应用的图案。",
+          "impact": "不懂它，就不知道能不能把桌面图标换成自己喜欢的图。"
+        },
+        {
+          "term": "角标",
+          "explanation": "应用图标右上角的小红点或数字",
+          "inProject": "在「Facet」这张卡里，它出现在「自定义应用图标和角标」，指的是应用图标右上角的小红点或数字。",
+          "impact": "不懂它，就看漏了它还能改未读提醒样式。"
+        },
+        {
+          "term": "快捷指令",
+          "explanation": "苹果自带的自动化工具，可以把多个操作串起来",
+          "inProject": "在「Facet」这张卡里，它出现在「并接入快捷指令和控制中心小组件」，指的是苹果自带的自动化工具。",
+          "impact": "不懂它，就不知道部分定制需要先建一条快捷指令。"
+        },
+        {
+          "term": "控制中心",
+          "explanation": "从屏幕角落下滑出来的快捷开关面板",
+          "inProject": "在「Facet」这张卡里，它出现在「并接入快捷指令和控制中心小组件」，指的是从屏幕角落下滑出来的快捷开关面板。",
+          "impact": "不懂它，就找不到它加的那个小组件在哪。"
+        },
+        {
+          "term": "越狱",
+          "explanation": "绕过苹果限制、获取系统最高权限的做法",
+          "inProject": "在「Facet」这张卡里，它出现在「无需越狱即可在支持的系统版本上直接使用」，指的是不用破解系统就能用这个工具。",
+          "impact": "不懂它，就不明白这个工具和需要越狱的插件有什么不同。"
+        },
+        {
+          "term": "系统权限",
+          "explanation": "系统允许软件改动外观或访问功能的范围",
+          "inProject": "在「Facet」这张卡里，它出现在「部分高级功能需要较高的系统权限」，指的是系统允许软件改动外观或访问功能的范围。",
+          "impact": "不懂它，就不知道为什么要去设置里授权，也不理解风险提示。"
+        }
+      ],
+      "tags": [
+        "能直接用"
+      ],
+      "what": "一个给 iPhone 做界面定制的工具，能改钱包卡面、状态栏和图标等系统外观。",
+      "canDo": "你可以换钱包卡面图案、自定义应用图标和角标、改状态栏、切换相机、调整系统小设置、设置通话录音提示音，并接入快捷指令和控制中心小组件。",
+      "audience": "喜欢折腾 iPhone 外观、愿意按说明安装的普通用户；支持 iOS 16.0–27.3 RC。",
+      "difficultyNote": "门槛不高，主要是要按系统版本装对工具，并授予相应权限。",
+      "difficultyConfig": "需要对应版本的 iOS 设备；部分定制项要开启系统权限或配合快捷指令。",
+      "difficultyInstall": "下载对应版本的程序，按说明安装到设备并允许所需权限即可；步骤清楚。"
+    }
+  },
+  {
+    "full_name": "ShintoKosei/Opusetta",
+    "description": "LSPosed (API 102) Device Region & Environment Guard Module for Android",
+    "stars": 1028,
+    "language": "Kotlin",
+    "readme_excerpt": "**面向 Android 的 LSPosed（API 102）设备地区与环境伪装模块** **简体中文** · [English](README.en.md) 基于最新 `libxposed` API 102 构建的现代化 Android 设备环境守卫模块。针对 Claude 等对地区与环境信号敏感的客户端，提供电信/SIM、时区、语言 / Configuration、GPS/融合定位（含微漂移）、设备型号（`Build.*`）、确定性 `ANDROID_ID`、Wi-Fi 信息净化与合成、非计费网络及代理/VPN 痕迹隐藏，并配备启动前断网熔断守卫、本机 IP 与环境体检及双 UI…",
+    "fetched_at": "2026-12-17T01:01:00.298Z",
+    "heat": 3,
+    "difficulty": 1,
+    "translation": {
+      "purpose": "提供可复用的接口或开发工具",
+      "strengths": [
+        "在 GitHub 已获得 1028 颗星，受到不少关注",
+        "使用 Kotlin 编写，源码公开可查"
+      ],
+      "pitfalls": [
+        "项目说明以英文为主，中文用户需要借助翻译阅读"
+      ],
+      "install": [
+        {
+          "text": "打开项目主页",
+          "explanation": "在 GitHub 查看项目说明"
+        },
+        {
+          "text": "按 README 说明安装",
+          "explanation": "照着文档准备运行环境"
+        }
+      ],
+      "terms": [],
+      "what": "一个 Android LSPosed 模块，用于伪装设备地区、环境和定位信息。",
+      "canDo": "你可以让应用认为你在其他地区，或隐藏真实的设备指纹。它会修改运行时的地区、时区、语言、GPS位置和设备信息，帮助绕过地区限制或保护隐私。安装后可通过 LSPosed 模块生效，无需Root即可使用，也支持自定义配置。",
+      "audience": "对地区受限应用感兴趣、或需要修改设备指纹进行隐私测试的 Android 用户。",
+      "difficultyNote": "需要配合 LSPosed 框架使用，需先确保 Android 环境支持 API 102 并授权模块权限。",
+      "difficultyConfig": "涉及 LSPosed 环境和系统权限的配置。",
+      "difficultyInstall": "下载模块后放入 LSPosed 目录，打开 LSPosed 界面启用即可，无需编译或命令行。"
+    },
+    "translation_fallback": true,
+    "translation_error": "ShintoKosei/Opusetta 超时（45s）",
+    "translation_fields_pending": true
+  },
+  {
+    "full_name": "wrong-nebula/sculta",
+    "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+    "stars": 29967,
+    "language": "Rust",
+    "readme_excerpt": "**A ~1.7 MB native / ~0.8 MB WASM pure-Rust headless 3D polyhedral modeling engine built for AI agents — CLI, WASM, and MCP server.** Sculta replaces headless Blender's 3D mesh modeling, boolean, and studio-preview workflow for AI agents with a single pure-Rust binary—trading the 953 MB desktop…",
+    "fetched_at": "2026-12-17T01:01:00.298Z",
+    "heat": 5,
+    "difficulty": 4,
+    "translation": {
+      "purpose": "让人工智能用文字直接建出三维模型",
+      "strengths": [
+        "体积极小，纯 Rust 编写，下载和启动速度比传统的 Blender 快得多，不占内存。",
+        "专为 AI 设计，提供命令行和 MCP 接口，让 AI 能直接操控 3D 模型，无需人工干预。",
+        "支持 B-rep 建模和布尔运算，能处理复杂的几何形状，且包含预览功能，结果直观。"
+      ],
+      "pitfalls": [
+        "功能相对精简，主要面向多面体建模，可能不支持 Blender 中那些复杂的艺术化或高精度曲面操作。",
+        "需要用户或 AI 具备基本的 3D 建模概念（如 B-rep、布尔运算），否则难以理解输出结果。",
+        "作为独立替代方案，生态不如 Blender 丰富，插件和教程资源较少，遇到问题时社区支持可能有限。"
+      ],
+      "install": [
+        {
+          "text": "下载 Sculta 二进制文件 (Native 或 WASM)",
+          "explanation": "获取适用于你操作系统的主程序，Native 版本用于本地运行，WASM 版本用于浏览器环境。"
+        },
+        {
+          "text": "配置 MCP Server 或 CLI 环境",
+          "explanation": "设置好命令行工具或模型上下文协议服务器，以便 AI 代理能够调用该引擎进行建模。"
+        },
+        {
+          "text": "运行测试命令验证安装",
+          "explanation": "执行一个简单的建模指令，确认引擎能正常生成 3D 数据或预览图像。"
+        }
+      ],
+      "terms": [
+        {
+          "term": "Rust",
+          "explanation": "一种高性能、注重安全的编程语言，常用于开发快速且稳定的系统级软件。",
+          "inProject": "在「sculta」这张卡里，它出现在「体积极小，纯 Rust 编写，下载和启动速度比传统的 Blender 快得多，不占内存」，指的是一种高性能、注重安全的编程语言，常用于开发快速且稳定的系统级软件。",
+          "impact": "不懂它，读「体积极小，纯 Rust 编写，下载和启动速度比传统的 Blender 快得多，不占内存」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "B-rep",
+          "explanation": "边界表示法，一种用数学公式精确描述物体表面和边界的 3D 建模技术，比简单的网格更精确。",
+          "inProject": "在「sculta」这张卡里，它出现在「支持 B-rep 建模和布尔运算，能处理复杂的几何形状，且包含预览功能，结果直观」，指的是边界表示法，一种用数学公式精确描述物体表面和边界的 3D 建模技术，比简单的网格更精确。",
+          "impact": "不懂它，读「支持 B-rep 建模和布尔运算，能处理复杂的几何形状，且包含预览功能，结果直观」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "CLI",
+          "explanation": "命令行界面，通过输入文字指令来操作软件，而不是点击鼠标按钮。",
+          "inProject": "在「sculta」这张卡里，它属于项目用到的技术背景，指的是命令行界面，通过输入文字指令来操作软件，而不是点击鼠标按钮。",
+          "impact": "不懂它，卡片里的技术背景会接不上，但不影响照着步骤操作。"
+        },
+        {
+          "term": "MCP",
+          "explanation": "模型上下文协议，一种让 AI 大模型能够与外部工具（如 3D 引擎）进行通信和交互的标准接口。",
+          "inProject": "在「sculta」这张卡里，它出现在「AI 可以通过命令行或 MCP 接口调用它，完成建模、布尔运算和预览」，指的是模型上下文协议，一种让 AI 大模型能够与外部工具（如 3D 引擎）进行通信和交互的标准接口。",
+          "impact": "不懂它，读「AI 可以通过命令行或 MCP 接口调用它，完成建模、布尔运算和预览」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "WASM",
+          "explanation": "WebAssembly，一种让代码能在浏览器中高效运行的技术，使得 3D 引擎可以直接在网页上运行。",
+          "inProject": "在「sculta」这张卡里，它出现在「获取适用于你操作系统的主程序，Native 版本用于本地运行，WASM 版本用于浏览器环境」，指的是 WebAssembly，一种让代码能在浏览器中高效运行的技术，使得 3D 引擎可以直接在网页上运行。",
+          "impact": "不懂它，读「获取适用于你操作系统的主程序，Native 版本用于本地运行，WASM 版本用于浏览器环境」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "Blender",
+          "explanation": "免费的三维建模软件",
+          "inProject": "在「sculta」这张卡里，它出现在「因为体积极小，启动比 Blender 快得多」，指的是免费的三维建模软件。",
+          "impact": "不懂它，读「因为体积极小，启动比 Blender 快得多」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "AI",
+          "explanation": "人工智能",
+          "inProject": "在「sculta」这张卡里，它出现在「懂三维建模概念、想让 AI 自动生成模型的开发者或技术美术」，指的是人工智能。",
+          "impact": "不懂它，读「懂三维建模概念、想让 AI 自动生成模型的开发者或技术美术」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "模型",
+          "explanation": "人工智能的“大脑”，决定它怎么理解和回答",
+          "inProject": "在「sculta」这张卡里，它出现在「让人工智能用文字直接建出三维模型」，指的是人工智能的“大脑”，决定它怎么理解和回答。",
+          "impact": "不懂它，读「让人工智能用文字直接建出三维模型」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "接口",
+          "explanation": "程序之间互相调用的通道",
+          "inProject": "在「sculta」这张卡里，它出现在「AI 可以通过命令行或 MCP 接口调用它，完成建模、布尔运算和预览」，指的是程序之间互相调用的通道。",
+          "impact": "不懂它，读「AI 可以通过命令行或 MCP 接口调用它，完成建模、布尔运算和预览」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "服务器",
+          "explanation": "一直开机为别人提供服务的电脑",
+          "inProject": "在「sculta」这张卡里，它出现在「设置好命令行工具或模型上下文协议服务器，以便 AI 代理能够调用该引擎进行建模」，指的是一直开机为别人提供服务的电脑。",
+          "impact": "不懂它，读「设置好命令行工具或模型上下文协议服务器，以便 AI 代理能够调用该引擎进行建模」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "命令行",
+          "explanation": "用打字命令操作电脑的方式",
+          "inProject": "在「sculta」这张卡里，它出现在「设置好命令行工具或模型上下文协议服务器，以便 AI 代理能够调用该引擎进行建模」，指的是用打字命令操作电脑的方式。",
+          "impact": "不懂它，读「设置好命令行工具或模型上下文协议服务器，以便 AI 代理能够调用该引擎进行建模」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "布尔运算",
+          "explanation": "把两个三维形状相加、相减或取交集的操作",
+          "inProject": "在「sculta」这张卡里，它出现在「支持 B-rep 建模和布尔运算，能处理复杂的几何形状，且包含预览功能，结果直观」，指的是把两个三维形状相加、相减或取交集的操作。",
+          "impact": "不懂它，读「支持 B-rep 建模和布尔运算，能处理复杂的几何形状，且包含预览功能，结果直观」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "Native",
+          "explanation": "直接为当前系统编译、不依赖额外运行环境的版本",
+          "inProject": "在「sculta」这张卡里，它出现在「获取适用于你操作系统的主程序，Native 版本用于本地运行，WASM 版本用于浏览器环境」，指的是直接为当前系统编译、不依赖额外运行环境的版本。",
+          "impact": "不懂它，读「获取适用于你操作系统的主程序，Native 版本用于本地运行，WASM 版本用于浏览器环境」这句时会卡住，也看不懂作者为什么这么建议。"
+        }
+      ],
+      "tags": [
+        "能直接用"
+      ],
+      "what": "这是一个专给 [[AI]] 用的三维建模引擎，体积只有一两兆，能用文字指令直接建模型。",
+      "canDo": "AI 可以通过[[命令行]]或 [[MCP]] 接口调用它，完成建模、[[布尔运算]]和预览。因为体积极小，启动比 [[Blender]] 快得多。适合把建模塞进自动化流程，或者让助手直接产出三维模型。",
+      "audience": "懂三维建模概念、想让 AI 自动生成模型的开发者或技术美术。",
+      "difficultyNote": "引擎很小，但建模概念和接口配置都需要专业知识。",
+      "difficultyConfig": "体积极小，普通电脑就能跑，不需要好显卡。",
+      "difficultyInstall": "下载对应版本的程序，配好接口或命令行环境，再跑测试命令验证。"
+    }
+  },
+  {
+    "full_name": "tiann/iDroid",
+    "description": "Open an app. You're in iOS.",
+    "stars": 14766,
+    "language": "C++",
+    "readme_excerpt": "iDroid Run unmodified iOS natively on Android, inside an ordinary app. No flashing. No root. No CPU emulation. Website · Download APK · Demo Video · Known Issues · Discussions iDroid runs an unmodified iOS system on Android — up to the Home Screen and apps — natively on your phone's arm64 CPU…",
+    "fetched_at": "2026-12-17T01:01:00.298Z",
+    "heat": 4,
+    "difficulty": 2,
+    "translation": {
+      "purpose": "让你在安卓手机直接打开苹果应用",
+      "strengths": [
+        "不用刷机改系统，普通手机就能试",
+        "点开就能用，操作门槛低"
+      ],
+      "pitfalls": [
+        "手机要留较多存储空间",
+        "部分应用可能卡顿"
+      ],
+      "install": [
+        {
+          "text": "下载安装包",
+          "explanation": "从项目页拿到打包文件"
+        },
+        {
+          "text": "点击安装",
+          "explanation": "按提示装到手机"
+        }
+      ],
+      "terms": [
+        {
+          "term": "刷机",
+          "explanation": "把手机系统整个换成另一个版本，有变砖风险",
+          "inProject": "在「iDroid」这张卡里，它出现在「不用刷机改系统，普通手机就能试」，指的是把手机系统整个换成另一个版本，有变砖风险。",
+          "impact": "不懂它，读「不用刷机改系统，普通手机就能试」这句时会卡住，也看不懂作者为什么这么建议。"
+        }
+      ],
+      "tags": [
+        "能直接用"
+      ],
+      "what": "这是一个让安卓手机直接运行苹果系统应用的工具，不用[[刷机]]，也不用改手机系统。",
+      "canDo": "装好后，安卓手机里会出现一个接近苹果系统的界面，能启动部分苹果应用。它借用手机自己的芯片直接运行，而不是慢慢模拟，所以点开就能用。玩完卸掉应用，手机恢复原样。",
+      "audience": "想在安卓手机上尝鲜苹果应用、又不想折腾刷机的人，适合临时体验，不适合当主力机。",
+      "difficultyNote": "安装本身简单，真正的门槛是手机性能和存储，以及部分应用能不能跑。",
+      "difficultyConfig": "手机要留出较多存储空间，性能弱的机型容易卡顿。",
+      "difficultyInstall": "下载安装包后点开按提示安装即可，不用刷机，也不用改系统。"
+    }
+  },
+  {
+    "full_name": "skuza-oss/vodka",
+    "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+    "stars": 12474,
+    "language": "HLSL",
+    "readme_excerpt": "**[💬 Join VODKA on Fluxer](https://fluxer.gg/KWtkSeP9)** · **[☕ Support on Ko-fi](https://ko-fi.com/skuza)** VODKA (by **skuza**) is a high-performance standalone Windows x64 fork of `larp`, an Xbox Series compatibility layer. It runs the title from a copy you supply and focuses on pushing…",
+    "fetched_at": "2026-12-17T01:01:00.298Z",
+    "heat": 4,
+    "difficulty": 3,
+    "translation": {
+      "purpose": "让微软游戏机的游戏能在电脑上跑起来",
+      "strengths": [
+        "让Windows电脑能流畅运行Xbox Series X/S的游戏，无需购买昂贵的主机。",
+        "性能优化极佳，通过D3D12技术让游戏在Windows上跑得又快又稳。"
+      ],
+      "pitfalls": [
+        "安装和配置过程可能比较复杂，对普通用户来说不太友好。",
+        "作为社区开发的项目，稳定性和兼容性可能不如官方软件，遇到问题时可能需要自己排查。"
+      ],
+      "install": [
+        {
+          "text": "访问项目GitHub页面下载最新版本的VODKA。",
+          "explanation": "获取软件的最新安装包。"
+        },
+        {
+          "text": "解压下载的文件到指定目录。",
+          "explanation": "将压缩包中的文件释放出来，准备安装。"
+        },
+        {
+          "text": "运行安装程序或启动脚本。",
+          "explanation": "执行安装步骤，将VODKA配置到你的系统中。"
+        }
+      ],
+      "terms": [
+        {
+          "term": "D3D12",
+          "explanation": "Direct3D 12，是Windows系统中的一个图形API，用于高性能的3D图形渲染。",
+          "inProject": "在「vodka」这张卡里，它出现在「性能优化极佳，通过D3D12技术让游戏在Windows上跑得又快又稳」，指的是 Direct3D 12，是Windows系统中的一个图形API，用于高性能的3D图形渲染。",
+          "impact": "不懂它，读「性能优化极佳，通过D3D12技术让游戏在Windows上跑得又快又稳」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "Xbox Series",
+          "explanation": "微软的Xbox Series X和S游戏主机系列。",
+          "inProject": "在「vodka」这张卡里，它出现在「它基于 D3D12 把 Xbox Series 游戏搬到 Windows 上跑」，指的是微软的Xbox Series X和S游戏主机系列。",
+          "impact": "不懂它，读「它基于 D3D12 把 Xbox Series 游戏搬到 Windows 上跑」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "GitHub",
+          "explanation": "一个代码托管平台，开发者可以在这里分享和管理项目代码。",
+          "inProject": "在「vodka」这张卡里，它属于项目用到的技术背景，指的是一个代码托管平台，开发者可以在这里分享和管理项目代码。",
+          "impact": "不懂它，卡片里的技术背景会接不上，但不影响照着步骤操作。"
+        },
+        {
+          "term": "Windows",
+          "explanation": "微软的操作系统",
+          "inProject": "在「vodka」这张卡里，它出现在「性能优化极佳，通过D3D12技术让游戏在Windows上跑得又快又稳」，指的是微软的操作系统。",
+          "impact": "不懂它，读「性能优化极佳，通过D3D12技术让游戏在Windows上跑得又快又稳」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "Xbox",
+          "explanation": "微软的游戏机",
+          "inProject": "在「vodka」这张卡里，它出现在「它基于 D3D12 把 Xbox Series 游戏搬到 Windows 上跑」，指的是微软的游戏机。",
+          "impact": "不懂它，读「它基于 D3D12 把 Xbox Series 游戏搬到 Windows 上跑」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "Series",
+          "explanation": "微软新一代游戏机系列",
+          "inProject": "在「vodka」这张卡里，它出现在「它基于 D3D12 把 Xbox Series 游戏搬到 Windows 上跑」，指的是微软新一代游戏机系列。",
+          "impact": "不懂它，读「它基于 D3D12 把 Xbox Series 游戏搬到 Windows 上跑」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "兼容层",
+          "explanation": "夹在游戏和系统之间，把主机专用指令翻译成电脑能懂的东西",
+          "inProject": "在「vodka」这张卡里，它出现在「这是一个让 Windows 电脑运行微软游戏机游戏的兼容层，自带图形化启动器」，指的是夹在游戏和系统之间，把主机专用指令翻译成电脑能懂的东西。",
+          "impact": "不懂它，读「这是一个让 Windows 电脑运行微软游戏机游戏的兼容层，自带图形化启动器」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "显卡",
+          "explanation": "电脑里负责画面和大量计算的硬件",
+          "inProject": "在「vodka」这张卡里，它属于项目用到的技术背景，指的是电脑里负责画面和大量计算的硬件。",
+          "impact": "不懂它，卡片里的技术背景会接不上，但不影响照着步骤操作。"
+        }
+      ],
+      "tags": [
+        "能直接用"
+      ],
+      "what": "这是一个让 Windows 电脑运行微软游戏机游戏的[[兼容层]]，自带图形化启动器。",
+      "canDo": "它基于 [[D3D12]] 把 Xbox Series 游戏搬到 Windows 上跑。启动器能省去一部分手工配置。社区在持续更新兼容性，但具体游戏能不能跑要看实际进度。",
+      "audience": "想在自己电脑上玩主机游戏、愿意折腾的玩家。",
+      "difficultyNote": "兼容层类项目都要自己排错，稳定性和兼容性看具体游戏。",
+      "difficultyConfig": "游戏本身对[[显卡]]和内存有要求，电脑配置要够。",
+      "difficultyInstall": "从项目页下载压缩包，解压后运行安装程序或启动脚本。"
+    }
+  },
+  {
+    "full_name": "rokartur/rscode",
+    "description": "Visual Studio Code, rebuilt in Rust",
+    "stars": 11835,
+    "language": "Rust",
+    "readme_excerpt": "Download &nbsp;·&nbsp; Benchmark &nbsp;·&nbsp; Coverage &nbsp;·&nbsp; Translation &nbsp;·&nbsp; Build Use your VS Code settings, shortcuts and extensions on macOS, Linux and Windows. [Compare RSCode with VS Code and Zed in the latest release…",
+    "fetched_at": "2026-12-17T01:01:00.298Z",
+    "heat": 4,
+    "difficulty": 2,
+    "translation": {
+      "purpose": "让写代码的编辑器跑得更快更省资源",
+      "strengths": [
+        "打开和运行比原版更轻快",
+        "原来的插件大多能照常使用",
+        "界面和快捷键跟原版接近，换过来不用重学"
+      ],
+      "pitfalls": [
+        "还在开发中，功能没原版齐全",
+        "部分插件可能装不上或出毛病",
+        "遇到问题网上资料少，得自己折腾"
+      ],
+      "install": [
+        {
+          "text": "下载对应系统的安装包",
+          "explanation": "从项目发布页选自己电脑的版本"
+        },
+        {
+          "text": "安装后打开程序",
+          "explanation": "按提示装好，启动就能看到熟悉的编辑界面"
+        },
+        {
+          "text": "按需安装插件",
+          "explanation": "在扩展市场里挑自己要用的功能"
+        }
+      ],
+      "terms": [
+        {
+          "term": "编辑器",
+          "explanation": "专门用来写和改代码的软件",
+          "inProject": "在「rscode」这张卡里，它出现在「让写代码的编辑器跑得更快更省资源」，指的是专门用来写和改代码的软件。",
+          "impact": "不懂它，读「让写代码的编辑器跑得更快更省资源」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "插件",
+          "explanation": "给软件加功能的小程序，装上才有对应能力",
+          "inProject": "在「rscode」这张卡里，它出现在「原来的插件大多能照常使用」，指的是给软件加功能的小程序，装上才有对应能力。",
+          "impact": "不懂它，读「原来的插件大多能照常使用」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "扩展市场",
+          "explanation": "软件里集中下载插件的地方",
+          "inProject": "在「rscode」这张卡里，它出现在「在扩展市场里挑自己要用的功能」，指的是软件里集中下载插件的地方。",
+          "impact": "不懂它，读「在扩展市场里挑自己要用的功能」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "快捷键",
+          "explanation": "键盘上几个键组合，一下完成常用操作",
+          "inProject": "在「rscode」这张卡里，它出现在「界面和快捷键跟原版接近，换过来不用重学」，指的是键盘上几个键组合，一下完成常用操作。",
+          "impact": "不懂它，读「界面和快捷键跟原版接近，换过来不用重学」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "Visual Studio Code",
+          "explanation": "微软推出的免费代码编辑器，插件生态很大",
+          "inProject": "在「rscode」这张卡里，它出现在「这是一个用 Rust 重写的代码编辑器，界面和用法照着 Visual Studio Code 来做」，指的是微软推出的免费代码编辑器，插件生态很大。",
+          "impact": "不懂它，读「这是一个用 Rust 重写的代码编辑器，界面和用法照着 Visual Studio Code 来做」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "Rust",
+          "explanation": "一种运行快、注重内存安全的编程语言",
+          "inProject": "在「rscode」这张卡里，它出现在「这是一个用 Rust 重写的代码编辑器，界面和用法照着 Visual Studio Code 来做」，指的是一种运行快、注重内存安全的编程语言。",
+          "impact": "不懂它，读「这是一个用 Rust 重写的代码编辑器，界面和用法照着 Visual Studio Code 来做」这句时会卡住，也看不懂作者为什么这么建议。"
+        }
+      ],
+      "tags": [
+        "能直接用"
+      ],
+      "what": "这是一个用 [[Rust]] 重写的代码[[编辑器]]，界面和用法照着 [[Visual Studio Code]] 来做。",
+      "canDo": "启动和运行比原版轻快，占资源更少。原来的[[插件]]大多能照常装，[[快捷键]]和布局也接近原版，换过来不用重新学。它适合日常写代码，不适合依赖冷门扩展的重度工作流。",
+      "audience": "嫌原版编辑器卡、愿意尝鲜的开发者。",
+      "difficultyNote": "日常写代码够用，但项目还年轻，缺功能和插件兼容是主要风险。",
+      "difficultyConfig": "比原版省资源，普通电脑就能跑。",
+      "difficultyInstall": "下载对应系统的安装包，装好打开，再按需装[[插件]]。"
+    }
+  },
+  {
+    "full_name": "gary23w/f-ck_data_brokers",
+    "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+    "stars": 10142,
+    "language": "Python",
+    "readme_excerpt": "I remove people's data from data brokers. It is one of my main part-time jobs, and it has been a wild ride. All I want to do is help people. In the world of AI, that has become next to impossible. From where I sit, data brokers have ramped up production almost 1000x since GPT-4 came out. Every…",
+    "fetched_at": "2026-12-17T01:01:00.298Z",
+    "heat": 4,
+    "difficulty": 3,
+    "translation": {
+      "purpose": "提供人工智能相关的工具或模型",
+      "strengths": [
+        "在 GitHub 已获得 10142 颗星，受到不少关注",
+        "项目开源免费，可以自行查看和修改代码",
+        "使用 Python 编写，源码公开可查"
+      ],
+      "pitfalls": [
+        "项目说明以英文为主，中文用户需要借助翻译阅读"
+      ],
+      "install": [
+        {
+          "text": "打开项目主页",
+          "explanation": "在 GitHub 查看项目说明"
+        },
+        {
+          "text": "按 README 说明安装",
+          "explanation": "照着文档准备运行环境"
+        }
+      ],
+      "terms": [
+        {
+          "term": "数据经纪商",
+          "explanation": "专门收集、转卖个人信息的公司",
+          "inProject": "在「f-ck_data_brokers」这张卡里，它出现在「帮你向数据经纪商发送退出和删除请求」，指的是专门收集、转卖个人信息的公司。",
+          "impact": "不懂它，就不知道自己的信息是被谁收集和转卖的。"
+        },
+        {
+          "term": "退出请求",
+          "explanation": "要求商家停止出售或使用你信息的申请",
+          "inProject": "在「f-ck_data_brokers」这张卡里，它出现在「发送退出和删除请求」，指的是要求商家停止出售或使用你信息的申请。",
+          "impact": "不懂它，就分不清“退出”和“删除”是两种不同的诉求。"
+        },
+        {
+          "term": "删除请求",
+          "explanation": "要求商家删掉你个人数据的申请",
+          "inProject": "在「f-ck_data_brokers」这张卡里，它出现在「发送退出和删除请求」，指的是要求商家删掉你个人数据的申请。",
+          "impact": "不懂它，就不知道这个脚本真正要对方做的是什么。"
+        },
+        {
+          "term": "Python 脚本",
+          "explanation": "用 Python 语言写的一小段可执行程序",
+          "inProject": "在「f-ck_data_brokers」这张卡里，它出现在「一个免费开源的 Python 脚本」，指的是用 Python 语言写的一小段可执行程序。",
+          "impact": "不懂它，就不知道自己需要先在电脑上装 Python 才能用。"
+        },
+        {
+          "term": "依赖",
+          "explanation": "程序运行前需要先装好的其他代码库",
+          "inProject": "在「f-ck_data_brokers」这张卡里，它出现在「装 Python 依赖」，指的是程序运行前需要先装好的其他代码库。",
+          "impact": "不懂它，运行脚本时会报错却不知道缺了什么。"
+        },
+        {
+          "term": "命令行",
+          "explanation": "在黑色窗口里打字操作电脑的方式",
+          "inProject": "在「f-ck_data_brokers」这张卡里，它出现在「需要命令行和耐心跟进回执」，指的是在黑色窗口里打字操作电脑的方式。",
+          "impact": "不懂它，就不知道该怎么把脚本跑起来。"
+        },
+        {
+          "term": "验证邮件",
+          "explanation": "商家发到你邮箱、用来确认身份的信",
+          "inProject": "在「f-ck_data_brokers」这张卡里，它出现在「处理各站点发来的验证邮件」，指的是商家发到你邮箱、用来确认身份的信。",
+          "impact": "不懂它，请求可能停在验证环节，数据并不会被删除。"
+        },
+        {
+          "term": "GitHub",
+          "explanation": "存放和下载开源代码的网站",
+          "inProject": "在「f-ck_data_brokers」这张卡里，它出现在「在 GitHub 已获得 9430 颗星」，指的是存放和下载开源代码的网站。",
+          "impact": "不懂它，就不知道去哪里下载脚本和查看说明。"
+        },
+        {
+          "term": "源码",
+          "explanation": "程序员写的原始代码文件",
+          "inProject": "在「f-ck_data_brokers」这张卡里，它出现在「使用 Python 编写，源码公开可查」，指的是程序员写的原始代码文件。",
+          "impact": "不懂它，就不明白为什么可以自己查看和修改脚本。"
+        }
+      ],
+      "what": "一个自动向数据经纪商发送退出和删除请求的开源 Python 脚本",
+      "canDo": "运行脚本后，它会自动向多家数据经纪商提交退出和删除个人信息的请求，帮你减少个人数据被买卖。支持批量处理，完成后会显示每家的处理结果。需要你提供邮箱以接收验证邮件。",
+      "audience": "关心个人隐私、想批量清理数据经纪商档案但不想手动逐个操作的普通用户。",
+      "difficultyNote": "难点在于需要配置 Python 环境、安装依赖并处理验证邮件。",
+      "difficultyConfig": "需要安装 Python 3.7+、pip 安装依赖包、能收发验证邮件的邮箱，且需联网。",
+      "difficultyInstall": "克隆仓库或下载脚本，用命令行安装依赖（pip install -r requirements.txt），再运行主脚本并按提示输入邮箱，共三步且需命令行操作。"
+    },
+    "translation_fallback": true,
+    "translation_error": "gary23w/f-ck_data_brokers 超时（45s）"
+  },
+  {
+    "full_name": "4lwayz/portwatch-vi",
+    "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
+    "stars": 9232,
+    "language": "JavaScript",
+    "readme_excerpt": "**Does GTA VI run on PC yet?** A static GitHub Pages site that tracks every serious community effort to recompile, emulate or port the leaked Xbox Series build of GTA VI to PC. All efforts are scored on one ladder, and a scout refreshes the data every 3 hours. - One headline progress bar shows the…",
+    "fetched_at": "2026-12-17T01:01:00.298Z",
+    "heat": 4,
+    "difficulty": 1,
+    "translation": {
+      "purpose": "跟踪侠盗猎车手6何时能在电脑上玩",
+      "strengths": [
+        "不用自己去各个论坛和推特翻找消息，这里把大家关于GTA 6移植和模拟器的最新进展汇总在一起，每天更新，省去了大量搜索时间。",
+        "内容聚焦于社区自发的技术尝试（如重新编译和模拟），让你能直观看到目前的技术瓶颈和最新突破，而不是官方宣传稿。"
+      ],
+      "pitfalls": [
+        "这只是一个信息追踪页面，并不是游戏本身或下载链接，不能直接用来玩游戏，容易让期待下载的人产生误解。",
+        "内容依赖于社区成员的主动更新，如果社区活跃度高，信息可能杂乱；如果社区停滞，页面可能长时间没有实质变化，需要用户自己判断信息的时效性。"
+      ],
+      "install": [
+        {
+          "text": "访问 GitHub 仓库页面或项目主页",
+          "explanation": "由于这是一个基于网页的追踪器（Tracker），通常不需要本地安装软件，直接在浏览器中打开项目链接即可查看最新状态。"
+        },
+        {
+          "text": "查看 'Live Tracker' 部分",
+          "explanation": "在页面上找到实时追踪区域，这里会列出当前各个移植或模拟项目的状态、进度和最新日志。"
+        }
+      ],
+      "terms": [
+        {
+          "term": "Live Tracker",
+          "explanation": "实时追踪器。指一个动态更新的页面或列表，用于展示当前正在进行的技术尝试的最新状态，而不是静态的历史记录。",
+          "inProject": "在「portwatch-vi」这张卡里，它属于项目用到的技术背景，指的是实时追踪器。指一个动态更新的页面或列表，用于展示当前正在进行的技术尝试的最新状态，而不是静态的历史记录。",
+          "impact": "不懂它，卡片里的技术背景会接不上，但不影响照着步骤操作。"
+        },
+        {
+          "term": "GitHub",
+          "explanation": "一个全球领先的代码托管和协作平台，很多开源项目、技术实验和文档都会存放在这里。",
+          "inProject": "在「portwatch-vi」这张卡里，它属于项目用到的技术背景，指的是一个全球领先的代码托管和协作平台，很多开源项目、技术实验和文档都会存放在这里。",
+          "impact": "不懂它，卡片里的技术背景会接不上，但不影响照着步骤操作。"
+        },
+        {
+          "term": "GTA",
+          "explanation": "侠盗猎车手游戏",
+          "inProject": "在「portwatch-vi」这张卡里，它出现在「不用自己去各个论坛和推特翻找消息，这里把大家关于GTA 6移植和模拟器的最新进展汇总在一起，每天更新，省去了大量搜索时间」，指的是侠盗猎车手游戏。",
+          "impact": "不懂它，读「不用自己去各个论坛和推特翻找消息，这里把大家关于GTA 6移植和模拟器的最新进展汇总在一起，每天更新，省去了大量搜索时间」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "模拟器",
+          "explanation": "在电脑上假装成另一台设备的软件",
+          "inProject": "在「portwatch-vi」这张卡里，它出现在「它把社区移植、重编译和模拟器的尝试排成一张进度表，每天更新」，指的是在电脑上假装成另一台设备的软件。",
+          "impact": "不懂它，读「它把社区移植、重编译和模拟器的尝试排成一张进度表，每天更新」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "编译",
+          "explanation": "把写好的代码翻译成电脑能直接运行的程序",
+          "inProject": "在「portwatch-vi」这张卡里，它出现在「它把社区移植、重编译和模拟器的尝试排成一张进度表，每天更新」，指的是把写好的代码翻译成电脑能直接运行的程序。",
+          "impact": "不懂它，读「它把社区移植、重编译和模拟器的尝试排成一张进度表，每天更新」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "依赖",
+          "explanation": "程序运行前必须先装好的其他软件",
+          "inProject": "在「portwatch-vi」这张卡里，它出现在「内容依赖于社区成员的主动更新，如果社区活跃度高，信息可能杂乱」，指的是程序运行前必须先装好的其他软件。",
+          "impact": "不懂它，读「内容依赖于社区成员的主动更新，如果社区活跃度高，信息可能杂乱」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "移植",
+          "explanation": "把原本给一个平台写的程序改到另一个平台运行",
+          "inProject": "在「portwatch-vi」这张卡里，它出现在「它把社区移植、重编译和模拟器的尝试排成一张进度表，每天更新」，指的是把原本给一个平台写的程序改到另一个平台运行。",
+          "impact": "不懂它，读「它把社区移植、重编译和模拟器的尝试排成一张进度表，每天更新」这句时会卡住，也看不懂作者为什么这么建议。"
+        }
+      ],
+      "tags": [
+        "待定"
+      ],
+      "what": "这是一个网页追踪器，专门记录《侠盗猎车手 6》在电脑上跑起来的社区进展。",
+      "canDo": "它把社区[[移植]]、重编译和[[模拟器]]的尝试排成一张进度表，每天更新。想跟进这件事的人不用再翻论坛和社交平台。页面只报进展，不提供游戏下载。",
+      "audience": "关注这款游戏、想了解电脑版进展的玩家；想下载游戏的会失望。",
+      "difficultyNote": "打开网页就能看，没有任何安装门槛。",
+      "difficultyConfig": "无明显配置门槛。",
+      "difficultyInstall": "打开项目主页，找到实时追踪那一栏即可。"
+    }
+  },
+  {
+    "full_name": "nvdriver/nvdriver",
+    "description": "Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility",
+    "stars": 9164,
+    "language": "Rust",
+    "readme_excerpt": "I am taking applications for co-maintainer, if you have been contributing and wish to help maintain this project, please reach out. eric@quixi.ai `nvdriver` (`nvidia_rs.ko`) is a clean-room, open-source `#![no_std]` Rust Linux kernel driver for NVIDIA GPUs. The goal is a full drop-in replacement…",
+    "fetched_at": "2026-12-17T01:01:00.298Z",
+    "heat": 4,
+    "difficulty": 5,
+    "translation": {
+      "purpose": "给显卡写一套开源驱动，让系统更好支持新硬件",
+      "strengths": [
+        "用 Rust 写的开源显卡驱动，方便研究显卡怎么工作",
+        "代码不背历史包袱，适合学习和做实验"
+      ],
+      "pitfalls": [
+        "还在早期，功能不全，普通用户装不上",
+        "只面向开发者，遇到问题要自己看源码"
+      ],
+      "install": [
+        {
+          "text": "安装 Rust 编译工具",
+          "explanation": "先准备好能编译 Rust 的环境"
+        },
+        {
+          "text": "编译驱动模块",
+          "explanation": "按项目说明生成驱动文件"
+        },
+        {
+          "text": "加载到系统",
+          "explanation": "在支持的系统中启用这个驱动"
+        }
+      ],
+      "terms": [
+        {
+          "term": "显卡",
+          "explanation": "电脑里负责画面和大量计算的硬件",
+          "inProject": "在「nvdriver」这张卡里，它出现在「代码从零写起，方便研究显卡怎么工作」，指的是电脑里负责画面和大量计算的硬件。",
+          "impact": "不懂它，读「代码从零写起，方便研究显卡怎么工作」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "Rust",
+          "explanation": "一种注重速度和安全性的编程语言",
+          "inProject": "在「nvdriver」这张卡里，它出现在「先准备好能编译 Rust 的环境」，指的是一种注重速度和安全性的编程语言。",
+          "impact": "不懂它，读「先准备好能编译 Rust 的环境」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "编译",
+          "explanation": "把写好的代码翻译成电脑能直接运行的程序",
+          "inProject": "在「nvdriver」这张卡里，它出现在「先准备好能编译 Rust 的环境」，指的是把写好的代码翻译成电脑能直接运行的程序。",
+          "impact": "不懂它，读「先准备好能编译 Rust 的环境」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "源码",
+          "explanation": "程序员写的原始代码",
+          "inProject": "在「nvdriver」这张卡里，它出现在「只面向开发者，遇到问题要自己看源码」，指的是程序员写的原始代码。",
+          "impact": "不懂它，读「只面向开发者，遇到问题要自己看源码」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "驱动",
+          "explanation": "让操作系统认识并指挥硬件工作的底层程序",
+          "inProject": "在「nvdriver」这张卡里，它出现在「按项目说明生成驱动文件」，指的是让操作系统认识并指挥硬件工作的底层程序。",
+          "impact": "不懂它，读「按项目说明生成驱动文件」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "Linux",
+          "explanation": "开源的操作系统，服务器和开发者常用",
+          "inProject": "在「nvdriver」这张卡里，它出现在「熟悉 Linux 内核和驱动开发的开发者」，指的是开源的操作系统，服务器和开发者常用。",
+          "impact": "不懂它，读「熟悉 Linux 内核和驱动开发的开发者」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "NVIDIA",
+          "explanation": "生产显卡的厂商，它的显卡常被用于计算和游戏",
+          "inProject": "在「nvdriver」这张卡里，它出现在「它覆盖从 Maxwell 到 Blackwell 的 NVIDIA 显卡，并兼容现有显卡接口」，指的是生产显卡的厂商，它的显卡常被用于计算和游戏。",
+          "impact": "不懂它，读「它覆盖从 Maxwell 到 Blackwell 的 NVIDIA 显卡，并兼容现有显卡接口」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "Maxwell",
+          "explanation": "NVIDIA 显卡的一代架构，较老的型号属于这一代",
+          "inProject": "在「nvdriver」这张卡里，它出现在「它覆盖从 Maxwell 到 Blackwell 的 NVIDIA 显卡，并兼容现有显卡接口」，指的是 NVIDIA 显卡的一代架构，较老的型号属于这一代。",
+          "impact": "不懂它，读「它覆盖从 Maxwell 到 Blackwell 的 NVIDIA 显卡，并兼容现有显卡接口」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "Blackwell",
+          "explanation": "NVIDIA 较新的一代显卡架构",
+          "inProject": "在「nvdriver」这张卡里，它出现在「它覆盖从 Maxwell 到 Blackwell 的 NVIDIA 显卡，并兼容现有显卡接口」，指的是 NVIDIA 较新的一代显卡架构。",
+          "impact": "不懂它，读「它覆盖从 Maxwell 到 Blackwell 的 NVIDIA 显卡，并兼容现有显卡接口」这句时会卡住，也看不懂作者为什么这么建议。"
+        }
+      ],
+      "tags": [
+        "能学习"
+      ],
+      "what": "这是一个用 [[Rust]] 写的开源[[显卡]][[驱动]]，让 Linux 系统更好支持新显卡。",
+      "canDo": "它覆盖从 Maxwell 到 Blackwell 的 NVIDIA 显卡，并兼容现有显卡接口。代码从零写起，方便研究显卡怎么工作。适合拿来做实验和教学，不适合日常装机。",
+      "audience": "熟悉 Linux 内核和驱动开发的开发者；普通用户装不上。",
+      "difficultyNote": "驱动开发本身就是硬骨头，项目也还在早期。",
+      "difficultyConfig": "需要对应的 NVIDIA 显卡和 Linux 环境。",
+      "difficultyInstall": "装好 [[Rust]] [[编译]]工具，编译驱动模块，再加载到系统；全程[[命令行]]。"
+    }
+  },
+  {
+    "full_name": "LewisOrton/tailremote",
+    "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+    "stars": 8964,
+    "language": "C",
+    "readme_excerpt": "**The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.** **[Website](https://tailremote.com)** &nbsp;·&nbsp; **[Docs](https://tailremote.com/docs)** &nbsp;·&nbsp; **[SKILL.md](SKILL.md)** &nbsp;·&nbsp…",
+    "fetched_at": "2026-12-17T01:01:00.298Z",
+    "heat": 4,
+    "difficulty": 1,
+    "translation": {
+      "purpose": "让你用极小软件快速远程操控电脑",
+      "strengths": [
+        "软件体积非常小，安装不占空间",
+        "画面传输速度极快，操作几乎无延迟",
+        "支持主流电脑系统，连接稳定流畅"
+      ],
+      "pitfalls": [
+        "需要配合专用网络工具才能跨网络使用",
+        "对电脑硬件性能有一定要求，老旧设备可能卡顿"
+      ],
+      "install": [
+        {
+          "text": "下载安装包",
+          "explanation": "从项目页面获取对应系统的安装文件"
+        },
+        {
+          "text": "运行安装程序",
+          "explanation": "双击文件并按照提示完成软件安装"
+        }
+      ],
+      "terms": [
+        {
+          "term": "远程桌面",
+          "explanation": "通过网络控制另一台电脑屏幕和鼠标的技术"
+        },
+        {
+          "term": "Tailscale",
+          "explanation": "一种让不同地方的电脑像在同一局域网内互连的工具"
+        },
+        {
+          "term": "局域网",
+          "explanation": "指同一个房间或办公室内连接在一起的电脑网络"
+        }
+      ],
+      "tags": [
+        "能直接用"
+      ],
+      "what": "体积仅0.5 MB的极速远程桌面",
+      "canDo": "它让你在局域网或 Tailscale 网络上几乎无延迟地控制另一台电脑，画面流畅、响应快速。无需繁琐配置，只需安装小体积客户端即可实现远程操作。",
+      "audience": "需要高效远程控制电脑、对速度有要求的个人或团队用户",
+      "difficultyNote": "难点在于需要配合 Tailscale 等专用网络工具",
+      "difficultyConfig": "支持 macOS、Windows、Omarchy 系统（一个基于 Linux 的发行版）；需要联网并安装 Tailscale；对电脑显卡和 CPU 有基本性能要求",
+      "difficultyInstall": "下载对应系统的安装包，双击运行并按提示完成安装，约两步即可"
+    },
+    "translation_fields_pending": true
+  },
+  {
+    "full_name": "alesha-pro/llm.asm",
+    "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
+    "stars": 8739,
+    "language": "Assembly",
+    "readme_excerpt": "**A self-evolving Ring-0 AI operating system and GPU inference engine written in pure x86-64 NASM and hand-assembled NVIDIA Ampere SASS.** Boots straight onto an RTX 3090 from UEFI with **zero Linux, zero CUDA, zero NVIDIA driver, and zero `libc`** — running **`Qwen4-35B-A3B`** (`64K` context in…",
+    "fetched_at": "2026-12-17T01:01:00.298Z",
+    "heat": 4,
+    "difficulty": 5,
+    "translation": {
+      "purpose": "在一台显卡上直接启动自己运行的人工智能系统",
+      "strengths": [
+        "不用装 Linux 或 CUDA，开机就能直接运行",
+        "在一张显卡上就能跑较大的模型，速度也不慢"
+      ],
+      "pitfalls": [
+        "只支持特定型号的显卡，普通电脑跑不了",
+        "属于实验项目，稳定性和文档都有限"
+      ],
+      "install": [
+        {
+          "text": "准备一台带 RTX 3090 的电脑",
+          "explanation": "需要这张特定显卡才能启动"
+        },
+        {
+          "text": "把系统写入启动盘",
+          "explanation": "按项目说明制作可启动的 U 盘"
+        },
+        {
+          "text": "从 U 盘启动",
+          "explanation": "开机时选择 U 盘，进入自带的人工智能系统"
+        }
+      ],
+      "terms": [
+        {
+          "term": "RTX 3090",
+          "explanation": "英伟达的一张高端显卡",
+          "inProject": "在「llm.asm」这张卡里，它出现在「官方数据是在一张 RTX 3090 上跑到每秒 150 个词元、支持 64K 上下文」，指的是英伟达的一张高端显卡。",
+          "impact": "不懂它，读「官方数据是在一张 RTX 3090 上跑到每秒 150 个词元、支持 64K 上下文」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "Linux",
+          "explanation": "一种免费的操作系统",
+          "inProject": "在「llm.asm」这张卡里，它出现在「不用装 Linux 或 CUDA，开机就能直接运行」，指的是一种免费的操作系统。",
+          "impact": "不懂它，读「不用装 Linux 或 CUDA，开机就能直接运行」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "CUDA",
+          "explanation": "英伟达显卡的计算平台",
+          "inProject": "在「llm.asm」这张卡里，它出现在「不用装 Linux 或 CUDA，开机就能直接运行」，指的是英伟达显卡的计算平台。",
+          "impact": "不懂它，读「不用装 Linux 或 CUDA，开机就能直接运行」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "显卡",
+          "explanation": "电脑里负责画面和大量计算的硬件",
+          "inProject": "在「llm.asm」这张卡里，它出现在「需要这张特定显卡才能启动」，指的是电脑里负责画面和大量计算的硬件。",
+          "impact": "不懂它，读「需要这张特定显卡才能启动」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "模型",
+          "explanation": "人工智能的“大脑”，决定它怎么理解和回答",
+          "inProject": "在「llm.asm」这张卡里，它出现在「在一张显卡上就能跑较大的模型，速度也不慢」，指的是人工智能的“大脑”，决定它怎么理解和回答。",
+          "impact": "不懂它，读「在一张显卡上就能跑较大的模型，速度也不慢」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "上下文",
+          "explanation": "模型一次能记住并处理的文字长度",
+          "inProject": "在「llm.asm」这张卡里，它出现在「官方数据是在一张 RTX 3090 上跑到每秒 150 个词元、支持 64K 上下文」，指的是模型一次能记住并处理的文字长度。",
+          "impact": "不懂它，读「官方数据是在一张 RTX 3090 上跑到每秒 150 个词元、支持 64K 上下文」这句时会卡住，也看不懂作者为什么这么建议。"
+        }
+      ],
+      "tags": [
+        "能直接用"
+      ],
+      "what": "这是一个实验性的人工智能系统，不装 Linux 也能在显卡上直接启动。",
+      "canDo": "它把推理引擎和系统一起写在启动层，开机后直接加载[[模型]]。官方数据是在一张 [[RTX 3090]] 上跑到每秒 150 个词元、支持 64K [[上下文]]。适合研究极限优化的人。",
+      "audience": "熟悉汇编、操作系统和显卡底层的硬核开发者。",
+      "difficultyNote": "从硬件到代码都限定得很死，几乎没有容错空间。",
+      "difficultyConfig": "只支持 [[RTX 3090]] 这类特定显卡，别的机器跑不了。",
+      "difficultyInstall": "准备一台带对应显卡的电脑，把系统写入启动盘，再从 U 盘启动。"
+    }
+  },
+  {
+    "full_name": "public-apis/public-apis",
+    "description": "A collective list of free APIs",
+    "stars": 505174,
+    "language": "Python",
+    "readme_excerpt": "Public APIs Sponsored by One free API key for IP geolocation, email validation, flight data, stock prices and web search. Get your free API key · Try it in Postman · Join our Discord Featured APIs: IPstack · Marketstack · Aviationstack · Weatherstack · Positionstack · Mailboxlayer · Numverify ·…",
+    "fetched_at": "2026-12-17T01:01:00.298Z",
+    "heat": 5,
+    "difficulty": 1,
+    "translation": {
+      "purpose": "汇总几百个免费网络服务，方便做小程序",
+      "strengths": [
+        "找免费接口的神库：想给自己的软件加功能（比如天气、股票、地图），不用自己开发，直接在这里找现成的免费接口就行。",
+        "省钱省时：涵盖了海量的数据源，不需要在全网到处搜索，一个页面就能快速对比和筛选。"
+      ],
+      "pitfalls": [
+        "质量参差不齐：因为是社区收集的，部分接口可能已经失效，或者虽然号称免费但有很严格的调用次数限制。",
+        "需要自行筛选：它只是一个目录，没有统一的调用标准，你依然需要一个个点进去看每个 API 的具体用法。"
+      ],
+      "install": [
+        {
+          "text": "访问 GitHub 仓库 public-apis/public-apis",
+          "explanation": "打开项目主页，进入这个 API 资源汇总列表。"
+        },
+        {
+          "text": "在 README 中根据分类寻找感兴趣的 API",
+          "explanation": "根据你的需求（如天气、金融、社交等）在列表中筛选合适的接口。"
+        },
+        {
+          "text": "点击 API 链接跳转至官方文档",
+          "explanation": "查看该接口的具体调用方法以及如何申请 API Key。"
+        }
+      ],
+      "terms": [
+        {
+          "term": "API",
+          "explanation": "应用程序接口，简单理解就是软件之间沟通的“接入口”，让你的程序能直接调用别人的数据或功能。",
+          "inProject": "在「public-apis」这张卡里，它出现在「打开项目主页，进入这个 API 资源汇总列表」，指的是应用程序接口，简单理解就是软件之间沟通的“接入口”，让你的程序能直接调用别人的数据或功能。",
+          "impact": "不懂它，读「打开项目主页，进入这个 API 资源汇总列表」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "接口",
+          "explanation": "程序之间互相调用的通道",
+          "inProject": "在「public-apis」这张卡里，它出现在「它省去一家家搜索和对比，但接口质量要自己核实」，指的是程序之间互相调用的通道。",
+          "impact": "不懂它，读「它省去一家家搜索和对比，但接口质量要自己核实」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "Key",
+          "explanation": "调用接口时用来证明身份的一串字符，也叫密钥",
+          "inProject": "在「public-apis」这张卡里，它出现在「查看该接口的具体调用方法以及如何申请 API Key」，指的是调用接口时用来证明身份的一串字符，也叫密钥。",
+          "impact": "不懂它，读「查看该接口的具体调用方法以及如何申请 API Key」这句时会卡住，也看不懂作者为什么这么建议。"
+        }
+      ],
+      "tags": [
+        "能直接用"
+      ],
+      "what": "这是一个免费[[API]]大全，把各种能直接调用的网络服务按类别列在一起。",
+      "canDo": "想给软件加天气、股票、地图等功能时，可以在这里找到现成接口。每条都带链接，点进去就是官方文档。它省去一家家搜索和对比，但接口质量要自己核实。",
+      "audience": "会写一点代码、想给小项目找免费数据源的人。",
+      "difficultyNote": "目录很好读，难在挑到还能用、额度够的那一个。",
+      "difficultyConfig": "无明显配置门槛，浏览器就能看。",
+      "difficultyInstall": "打开仓库，按分类找接口，点链接去官方文档看用法。"
+    }
+  },
+  {
+    "full_name": "morluto/rea",
+    "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+    "stars": 501814,
+    "language": "TypeScript",
+    "readme_excerpt": "**See a feature you like. Understand how it works, down to the binary level.** Ask your coding agent about an app, a game or a website. REA lets it look inside, explain how a feature works, show the evidence, and build a version for your project. **English** · [简体中文](docs/readme/README_zh.md) ·…",
+    "fetched_at": "2026-12-17T01:01:00.298Z",
+    "heat": 5,
+    "difficulty": 5,
+    "translation": {
+      "purpose": "让人工智能拆开软件看内部怎么运作并解释",
+      "strengths": [
+        "可以逆向工程几乎任何东西，包括应用行为和原生二进制文件。",
+        "提供了一整套工具链和框架，涵盖了逆向工程的各个方面。",
+        "支持多种目标平台，包括 iOS、Android、Windows、Mac 等。"
+      ],
+      "pitfalls": [
+        "学习曲线较陡，需要掌握多门技术，包括逆向工程、软件开发、安全等。",
+        "部署和配置环境比较复杂，需要安装和集成多个工具。",
+        "一些高级功能可能需要深入了解目标平台的内部实现。"
+      ],
+      "install": [
+        {
+          "text": "git clone https://github.com/morluto/rea.git",
+          "explanation": "从 GitHub 上克隆 Rea 的源代码到本地。"
+        },
+        {
+          "text": "cd rea && npm install",
+          "explanation": "进入 Rea 的目录并安装所需的 Node.js 包。"
+        },
+        {
+          "text": "rea init",
+          "explanation": "初始化 Rea 的工作目录和配置。"
+        }
+      ],
+      "terms": [
+        {
+          "term": "iOS",
+          "explanation": "苹果公司开发的移动操作系统。",
+          "inProject": "在「rea」这张卡里，它出现在「它支持 iOS、Android、Windows、Mac 等多个平台」，指的是苹果公司开发的移动操作系统。",
+          "impact": "不懂它，读「它支持 iOS、Android、Windows、Mac 等多个平台」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "Android",
+          "explanation": "谷歌开发的移动操作系统。",
+          "inProject": "在「rea」这张卡里，它出现在「它支持 iOS、Android、Windows、Mac 等多个平台」，指的是谷歌开发的移动操作系统。",
+          "impact": "不懂它，读「它支持 iOS、Android、Windows、Mac 等多个平台」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "Windows",
+          "explanation": "微软开发的桌面操作系统。",
+          "inProject": "在「rea」这张卡里，它出现在「它支持 iOS、Android、Windows、Mac 等多个平台」，指的是微软开发的桌面操作系统。",
+          "impact": "不懂它，读「它支持 iOS、Android、Windows、Mac 等多个平台」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "Mac",
+          "explanation": "苹果公司开发的桌面操作系统。",
+          "inProject": "在「rea」这张卡里，它出现在「它支持 iOS、Android、Windows、Mac 等多个平台」，指的是苹果公司开发的桌面操作系统。",
+          "impact": "不懂它，读「它支持 iOS、Android、Windows、Mac 等多个平台」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "RE",
+          "explanation": "Reverse Engineering 的缩写，即逆向工程。",
+          "inProject": "在「rea」这张卡里，它出现在「初始化 Rea 的工作目录和配置」，指的是 Reverse Engineering 的缩写，即逆向工程。",
+          "impact": "不懂它，读「初始化 Rea 的工作目录和配置」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "部署",
+          "explanation": "把软件装到能长期运行的地方",
+          "inProject": "在「rea」这张卡里，它出现在「部署和配置环境比较复杂，需要安装和集成多个工具」，指的是把软件装到能长期运行的地方。",
+          "impact": "不懂它，读「部署和配置环境比较复杂，需要安装和集成多个工具」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "框架",
+          "explanation": "搭软件用的半成品骨架",
+          "inProject": "在「rea」这张卡里，它出现在「提供了一整套工具链和框架，涵盖了逆向工程的各个方面」，指的是搭软件用的半成品骨架。",
+          "impact": "不懂它，读「提供了一整套工具链和框架，涵盖了逆向工程的各个方面」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "逆向工程",
+          "explanation": "从成品软件反推它的结构和实现方式",
+          "inProject": "在「rea」这张卡里，它出现在「提供了一整套工具链和框架，涵盖了逆向工程的各个方面」，指的是从成品软件反推它的结构和实现方式。",
+          "impact": "不懂它，读「提供了一整套工具链和框架，涵盖了逆向工程的各个方面」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "Node.js",
+          "explanation": "让 JavaScript 能在电脑上直接运行的环境",
+          "inProject": "在「rea」这张卡里，它出现在「进入 Rea 的目录并安装所需的 Node.js 包」，指的是让 JavaScript 能在电脑上直接运行的环境。",
+          "impact": "不懂它，读「进入 Rea 的目录并安装所需的 Node.js 包」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "命令行",
+          "explanation": "在黑色窗口里打字操作电脑的方式",
+          "inProject": "在「rea」这张卡里，它属于项目用到的技术背景，指的是在黑色窗口里打字操作电脑的方式。",
+          "impact": "不懂它，卡片里的技术背景会接不上，但不影响照着步骤操作。"
+        },
+        {
+          "term": "AI",
+          "explanation": "人工智能，让电脑模拟人做判断和创作的技术",
+          "inProject": "在「rea」这张卡里，它出现在「这是一个给 AI 编程助手用的逆向工程工具箱，能拆开软件看内部怎么运作」，指的是人工智能，让电脑模拟人做判断和创作的技术。",
+          "impact": "不懂它，读「这是一个给 AI 编程助手用的逆向工程工具箱，能拆开软件看内部怎么运作」这句时会卡住，也看不懂作者为什么这么建议。"
+        }
+      ],
+      "tags": [
+        "能直接用"
+      ],
+      "what": "这是一个给 [[AI]] 编程助手用的[[逆向工程]]工具箱，能拆开软件看内部怎么运作。",
+      "canDo": "它可以让助手分析一个应用、游戏或网站，指出某个功能是怎么实现的，并给出证据。它支持 iOS、Android、Windows、Mac 等多个平台。看懂行为后，还能照着重新实现。",
+      "audience": "做安全研究或[[逆向工程]]、想搞懂闭源软件的开发者。",
+      "difficultyNote": "要同时懂逆向、开发和平台内部机制，学习曲线很陡。",
+      "difficultyConfig": "分析大软件吃内存和 CPU，普通电脑能跑但会慢。",
+      "difficultyInstall": "克隆代码，装好 [[Node.js]] [[依赖]]，再运行初始化命令；需要[[命令行]]。"
+    }
+  },
+  {
+    "full_name": "freeCodeCamp/freeCodeCamp",
+    "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
+    "stars": 460319,
+    "language": "TypeScript",
+    "readme_excerpt": "[freeCodeCamp.org](https://www.freecodecamp.org) is a friendly community where you can learn to code for free. It is run by a [donor-supported 501(c)(3) charity](https://www.freecodecamp.org/donate) to help millions of busy adults transition into tech. Our community has already helped more than…",
+    "fetched_at": "2026-12-17T01:01:00.298Z",
+    "heat": 5,
+    "difficulty": 1,
+    "translation": {
+      "purpose": "免费学编程和计算机知识的在线课程",
+      "strengths": [
+        "免费学习编程，无需付费。",
+        "学习内容涵盖数学、编程和计算机科学，全面系统。",
+        "学习过程是互动式的，有项目和测试巩固知识。"
+      ],
+      "pitfalls": [
+        "学习路径需要自主安排，自制力差的可能半途而废。",
+        "大量内容需要自行搜索补充，需要付出时间和精力。",
+        "项目难度不定，有可能遇到超出现阶段水平的项目。"
+      ],
+      "install": [
+        {
+          "text": "git clone https://github.com/freeCodeCamp/freeCodeCamp.git",
+          "explanation": "克隆 freeCodeCamp 的 GitHub 仓库到本地。"
+        },
+        {
+          "text": "cd freeCodeCamp",
+          "explanation": "进入克隆后的项目目录。"
+        },
+        {
+          "text": "npm install",
+          "explanation": "安装项目所需的 Node.js 包依赖。"
+        },
+        {
+          "text": "npm run start",
+          "explanation": "启动本地开发服务器，访问 http://localhost:8080 即可开始学习。"
+        }
+      ],
+      "terms": [
+        {
+          "term": "GitHub",
+          "explanation": "一个基于云的软件开发平台，用于版本控制和协同开发。",
+          "inProject": "在「freeCodeCamp」这张卡里，它出现在「克隆 freeCodeCamp 的 GitHub 仓库到本地」，指的是一个基于云的软件开发平台，用于版本控制和协同开发。",
+          "impact": "不懂它，读「克隆 freeCodeCamp 的 GitHub 仓库到本地」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "Node.js",
+          "explanation": "一种 JavaScript 运行时环境，用于在服务器端执行 JavaScript 代码。",
+          "inProject": "在「freeCodeCamp」这张卡里，它出现在「安装项目所需的 Node.js 包依赖」，指的是一种 JavaScript 运行时环境，用于在服务器端执行 JavaScript 代码。",
+          "impact": "不懂它，读「安装项目所需的 Node.js 包依赖」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "npm",
+          "explanation": "Node Package Manager，Node.js 的包管理工具，用于安装、共享和管理 Node.js 包。",
+          "inProject": "在「freeCodeCamp」这张卡里，它属于项目用到的技术背景，指的是 Node Package Manager，Node.js 的包管理工具，用于安装、共享和管理 Node.js 包。",
+          "impact": "不懂它，卡片里的技术背景会接不上，但不影响照着步骤操作。"
+        },
+        {
+          "term": "服务器",
+          "explanation": "一直开机为别人提供服务的电脑",
+          "inProject": "在「freeCodeCamp」这张卡里，它出现在「启动本地开发服务器，访问 http://localhost:8080 即可开始学习」，指的是一直开机为别人提供服务的电脑。",
+          "impact": "不懂它，读「启动本地开发服务器，访问 http://localhost:8080 即可开始学习」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "依赖",
+          "explanation": "程序运行前必须先装好的其他软件",
+          "inProject": "在「freeCodeCamp」这张卡里，它出现在「安装项目所需的 Node.js 包依赖」，指的是程序运行前必须先装好的其他软件。",
+          "impact": "不懂它，读「安装项目所需的 Node.js 包依赖」这句时会卡住，也看不懂作者为什么这么建议。"
+        }
+      ],
+      "tags": [
+        "能学习"
+      ],
+      "what": "这是一个免费学编程的在线课程网站，也是一个可以自己部署的开源项目。",
+      "canDo": "课程覆盖数学、编程和计算机科学，配互动练习和项目。学完能拿到认证，所有内容免费，靠捐款维持。它既适合自学，也能拿来研究课程网站怎么做。",
+      "audience": "零基础想自学编程的人，或者想本地部署一套课程系统的开发者。",
+      "difficultyNote": "课程本身循序渐进，难在坚持和自己安排进度。",
+      "difficultyConfig": "在线学只要浏览器；本地部署要 [[Node.js]] 和[[依赖]]，普通电脑够用。",
+      "difficultyInstall": "克隆代码、用 [[npm]] 装依赖再启动；只想学习的话，直接上官网更方便。"
+    }
+  },
+  {
+    "full_name": "EbookFoundation/free-programming-books",
+    "description": ":books: Freely available programming books",
+    "stars": 403890,
+    "language": "Python",
+    "readme_excerpt": "Search the list at [https://ebookfoundation.github.io/free-programming-books-search/](https://ebookfoundation.github.io/free-programming-books-search/) [![https://ebookfoundation.github.io/free-programming-books-search/](https://img.shields.io/website?style=flat&logo=www&logoColor=whitesmoke&label=D…",
+    "fetched_at": "2026-12-17T01:01:00.298Z",
+    "heat": 5,
+    "difficulty": 1,
+    "translation": {
+      "purpose": "汇总可以免费阅读的编程书单",
+      "strengths": [
+        "免费获取大量编程书籍资源,涵盖多种语言和领域",
+        "书籍内容免费开放,可以自由复制、分发和修改",
+        "通过搜索引擎快速定位感兴趣的书籍,方便查阅学习"
+      ],
+      "pitfalls": [
+        "大量书籍可能质量参差不齐,需要谨慎选择",
+        "部分书籍内容可能过时,需要结合实际项目需求判断",
+        "书籍内容免费,可能缺乏完整的教程体系和后续支持服务"
+      ],
+      "install": [
+        {
+          "text": "git clone https://github.com/EbookFoundation/free-programming-books.git",
+          "explanation": "通过 Git 克隆项目到本地,获取所有书籍资源"
+        },
+        {
+          "text": "cd free-programming-books",
+          "explanation": "进入克隆的项目目录"
+        },
+        {
+          "text": "python -m http.server 8000",
+          "explanation": "启动一个本地 Web 服务器,访问 http://localhost:8000 查看书籍目录"
+        }
+      ],
+      "terms": [
+        {
+          "term": "Git",
+          "explanation": "一种分布式版本控制系统,用于管理代码和项目",
+          "inProject": "在「free-programming-books」这张卡里，它出现在「通过 Git 克隆项目到本地,获取所有书籍资源」，指的是一种分布式版本控制系统,用于管理代码和项目。",
+          "impact": "不懂它，读「通过 Git 克隆项目到本地,获取所有书籍资源」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "Python",
+          "explanation": "一种高级编程语言,用于开发 Web 应用和脚本",
+          "inProject": "在「free-programming-books」这张卡里，它属于项目用到的技术背景，指的是一种高级编程语言,用于开发 Web 应用和脚本。",
+          "impact": "不懂它，卡片里的技术背景会接不上，但不影响照着步骤操作。"
+        },
+        {
+          "term": "HTTP",
+          "explanation": "超文本传输协议,用于在 Web 浏览器和服务器之间传输数据",
+          "inProject": "在「free-programming-books」这张卡里，它出现在「启动一个本地 Web 服务器,访问 http://localhost:8000 查看书籍目录」，指的是超文本传输协议,用于在 Web 浏览器和服务器之间传输数据。",
+          "impact": "不懂它，读「启动一个本地 Web 服务器,访问 http://localhost:8000 查看书籍目录」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "服务器",
+          "explanation": "一直开机为别人提供服务的电脑",
+          "inProject": "在「free-programming-books」这张卡里，它出现在「启动一个本地 Web 服务器,访问 http://localhost:8000 查看书籍目录」，指的是一直开机为别人提供服务的电脑。",
+          "impact": "不懂它，读「启动一个本地 Web 服务器,访问 http://localhost:8000 查看书籍目录」这句时会卡住，也看不懂作者为什么这么建议。"
+        }
+      ],
+      "tags": [
+        "能学习"
+      ],
+      "what": "这是一份免费编程书单，按语言和主题整理了几千本可以合法阅读的书。",
+      "canDo": "书单覆盖多种语言和领域，点进去就是书的合法免费版本。可以按主题检索，找到入门或进阶读物。所有条目由社区维护，质量要自己判断。",
+      "audience": "想找免费教材自学编程的人。",
+      "difficultyNote": "打开就能查，难在从海量书里挑到适合自己的。",
+      "difficultyConfig": "无明显配置门槛，浏览器即可。",
+      "difficultyInstall": "直接用网页版搜索，或克隆仓库用 [[Python]] 起一个本地[[服务器]]查看。"
+    }
+  },
+  {
+    "full_name": "openclaw/openclaw",
+    "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
+    "stars": 396321,
+    "language": "TypeScript",
+    "readme_excerpt": "OpenClaw is an open-source AI assistant that runs on your own computer and meets you in the channels you already use: Discord, iMessage, Slack, Teams, Telegram, WhatsApp, and 20+ more, plus native apps for macOS, iOS, Android, Windows, and Linux. One Gateway runs it as a personal claw on a laptop…",
+    "fetched_at": "2026-12-17T01:01:00.298Z",
+    "heat": 5,
+    "difficulty": 4,
+    "translation": {
+      "purpose": "在你常用的聊天软件里帮你做事的智能助手",
+      "strengths": [
+        "在你常用的聊天软件里就能直接使唤它",
+        "Discord、Telegram、WhatsApp 等二十多个平台都能用",
+        "开源，可以自己部署在自己的电脑上"
+      ],
+      "pitfalls": [
+        "部署和配置需要一点技术基础",
+        "不同平台的功能支持不一致",
+        "还在快速更新，稳定性会波动"
+      ],
+      "install": [
+        {
+          "text": "git clone https://github.com/openclaw/openclaw.git",
+          "explanation": "从 GitHub 上克隆 openclaw 项目到本地"
+        },
+        {
+          "text": "cd openclaw",
+          "explanation": "进入 openclaw 目录"
+        },
+        {
+          "text": "cargo build --release",
+          "explanation": "编译 openclaw 项目，生成可执行文件"
+        }
+      ],
+      "terms": [
+        {
+          "term": "部署",
+          "explanation": "把软件装到能长期运行的地方",
+          "inProject": "在「openclaw」这张卡里，它出现在「部署和配置需要一点技术基础」，指的是把软件装到能长期运行的地方。",
+          "impact": "不懂它，读「部署和配置需要一点技术基础」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "编译",
+          "explanation": "把写好的代码翻译成电脑能直接运行的程序",
+          "inProject": "在「openclaw」这张卡里，它出现在「编译 openclaw 项目，生成可执行文件」，指的是把写好的代码翻译成电脑能直接运行的程序。",
+          "impact": "不懂它，读「编译 openclaw 项目，生成可执行文件」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "Discord",
+          "explanation": "一个聊天社区",
+          "inProject": "在「openclaw」这张卡里，它出现在「Discord、Telegram、WhatsApp 等二十多个平台都能用」，指的是一个聊天社区。",
+          "impact": "不懂它，读「Discord、Telegram、WhatsApp 等二十多个平台都能用」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "Telegram",
+          "explanation": "一个聊天软件",
+          "inProject": "在「openclaw」这张卡里，它出现在「Discord、Telegram、WhatsApp 等二十多个平台都能用」，指的是一个聊天软件。",
+          "impact": "不懂它，读「Discord、Telegram、WhatsApp 等二十多个平台都能用」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "WhatsApp",
+          "explanation": "一个聊天软件",
+          "inProject": "在「openclaw」这张卡里，它出现在「Discord、Telegram、WhatsApp 等二十多个平台都能用」，指的是一个聊天软件。",
+          "impact": "不懂它，读「Discord、Telegram、WhatsApp 等二十多个平台都能用」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "cargo",
+          "explanation": "Rust 语言自带的项目管理和编译工具",
+          "inProject": "在「openclaw」这张卡里，它属于项目用到的技术背景，指的是 Rust 语言自带的项目管理和编译工具。",
+          "impact": "不懂它，卡片里的技术背景会接不上，但不影响照着步骤操作。"
+        },
+        {
+          "term": "AI",
+          "explanation": "人工智能，让电脑模拟人做判断和创作的技术",
+          "inProject": "在「openclaw」这张卡里，它出现在「愿意自己部署服务、想让 AI 接管日常操作的技术用户」，指的是人工智能，让电脑模拟人做判断和创作的技术。",
+          "impact": "不懂它，读「愿意自己部署服务、想让 AI 接管日常操作的技术用户」这句时会卡住，也看不懂作者为什么这么建议。"
+        }
+      ],
+      "tags": [
+        "能直接用"
+      ],
+      "what": "这是一个能自己动手做事的 [[AI]] 助手，装在你自己电脑上，通过聊天软件跟你对话。",
+      "canDo": "它接入 Discord、Telegram、WhatsApp 等二十多个聊天平台，你在哪聊它就在哪。可以帮你查资料、跑命令、处理日常任务。项目开源，能部署在自己的机器上。",
+      "audience": "愿意自己部署服务、想让 AI 接管日常操作的技术用户。",
+      "difficultyNote": "功能强，但要自己编译部署，还要逐个平台配权限。",
+      "difficultyConfig": "要一台常开的电脑或服务器，跑助手本身不吃显卡。",
+      "difficultyInstall": "克隆代码，用 [[cargo]] 编译出程序，再按平台说明接入；需要[[命令行]]。"
+    }
+  },
+  {
+    "full_name": "nilbuild/developer-roadmap",
+    "description": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
+    "stars": 373951,
+    "language": "TypeScript",
+    "readme_excerpt": "roadmap.sh Community-driven roadmaps, articles and resources for developers Roadmaps are now interactive, you can click the nodes to read more about the topics. Here is the list of available roadmaps with more being actively worked upon. - [Frontend Roadmap](https://roadmap.sh/frontend) / [Frontend…",
+    "fetched_at": "2026-12-17T01:01:00.298Z",
+    "heat": 5,
+    "difficulty": 1,
+    "translation": {
+      "purpose": "给程序员的学习路线图和成长指南",
+      "strengths": [
+        "提供了互动式的路线图、指南和其他教育内容,帮助开发人员在职业生涯中成长。",
+        "涵盖了各种编程语言、框架、工具和技术,满足不同开发者的需求。",
+        "内容丰富,涵盖了从初级到高级的各个层面,适合不同经验水平的开发者。"
+      ],
+      "pitfalls": [
+        "内容量大,初次使用可能会被信息量吓到,需要花时间去整理和筛选。",
+        "涉及的技术和框架众多,有些可能过于专业或前沿,对初学者不太友好。",
+        "缺乏系统性的学习路径,需要自己组织和规划学习计划。"
+      ],
+      "install": [
+        {
+          "text": "git clone https://github.com/nilbuild/developer-roadmap.git",
+          "explanation": "克隆 GitHub 上的 developer-roadmap 仓库到本地。"
+        },
+        {
+          "text": "cd developer-roadmap",
+          "explanation": "进入克隆下来的 developer-roadmap 目录。"
+        },
+        {
+          "text": "open index.html",
+          "explanation": "打开 index.html 文件,在浏览器中查看路线图和内容。"
+        }
+      ],
+      "terms": [
+        {
+          "term": "git",
+          "explanation": "一种分布式版本控制系统,用于管理代码库。",
+          "inProject": "在「developer-roadmap」这张卡里，它出现在「克隆 GitHub 上的 developer-roadmap 仓库到本地」，指的是一种分布式版本控制系统,用于管理代码库。",
+          "impact": "不懂它，读「克隆 GitHub 上的 developer-roadmap 仓库到本地」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "clone",
+          "explanation": "从远程仓库复制一份到本地的过程。",
+          "inProject": "在「developer-roadmap」这张卡里，它属于项目用到的技术背景，指的是从远程仓库复制一份到本地的过程。",
+          "impact": "不懂它，卡片里的技术背景会接不上，但不影响照着步骤操作。"
+        },
+        {
+          "term": "cd",
+          "explanation": "在终端中切换目录的命令。",
+          "inProject": "在「developer-roadmap」这张卡里，它属于项目用到的技术背景，指的是在终端中切换目录的命令。",
+          "impact": "不懂它，卡片里的技术背景会接不上，但不影响照着步骤操作。"
+        },
+        {
+          "term": "open",
+          "explanation": "在 macOS 系统中打开文件或目录的命令。",
+          "inProject": "在「developer-roadmap」这张卡里，它属于项目用到的技术背景，指的是在 macOS 系统中打开文件或目录的命令。",
+          "impact": "不懂它，卡片里的技术背景会接不上，但不影响照着步骤操作。"
+        },
+        {
+          "term": "框架",
+          "explanation": "搭软件用的半成品骨架",
+          "inProject": "在「developer-roadmap」这张卡里，它出现在「内容覆盖语言、框架和工具」，指的是搭软件用的半成品骨架。",
+          "impact": "不懂它，读「内容覆盖语言、框架和工具」这句时会卡住，也看不懂作者为什么这么建议。"
+        }
+      ],
+      "tags": [
+        "能学习",
+        "能直接用"
+      ],
+      "what": "这是一个程序员学习路线图集合，把每个方向要学的东西画成可点击的地图。",
+      "canDo": "选一个方向就能看到从入门到进阶的节点，点开有讲解和资料。内容覆盖语言、框架和工具。它适合用来规划学习顺序，不适合当教材从头读到尾。",
+      "audience": "刚入行或者想转方向、需要一张全局地图的程序员。",
+      "difficultyNote": "内容量很大，难在筛掉不适合自己阶段的部分。",
+      "difficultyConfig": "网页版直接看；本地运行按仓库说明准备环境。",
+      "difficultyInstall": "在线直接访问；本地则克隆仓库，按说明打开页面。"
+    }
+  },
+  {
+    "full_name": "mattpocock/skills",
+    "description": "Skills for Real Engineers. Straight from my .agents directory.",
+    "stars": 349610,
+    "language": "Shell",
+    "readme_excerpt": "My agent skills that I use every day to do real engineering - not vibe coding. Developing real applications is hard. Approaches like GSD, BMAD, and Spec-Kit try to help by owning the process. But while doing so, they take away your control and make bugs in the process hard to resolve. These skills…",
+    "fetched_at": "2026-12-17T01:01:00.298Z",
+    "heat": 5,
+    "difficulty": 3,
+    "translation": {
+      "purpose": "给写代码的智能助手整理一套实用方法",
+      "strengths": [
+        "提供了一套实用的工程技能，帮助开发者高效地构建实际应用。",
+        "强调实际的工程实践，而不是花里胡哨的炫技。",
+        "灵活性强，让开发者有更多控制权，不会被过度的流程和框架限制"
+      ],
+      "pitfalls": [
+        "学习曲线较陡，需要一定的工程基础。",
+        "没有成熟的框架和模板，需要开发者自己搭建开发环境。",
+        "缺乏大型项目的经验分享，需要开发者在实战中总结和优化。"
+      ],
+      "install": [
+        {
+          "text": "git clone https://github.com/mattpocock/skills.git",
+          "explanation": "从 GitHub 上克隆该项目到本地"
+        },
+        {
+          "text": "cd skills",
+          "explanation": "进入克隆的项目目录"
+        },
+        {
+          "text": "npm install",
+          "explanation": "安装项目所依赖的 Node.js 包"
+        }
+      ],
+      "terms": [
+        {
+          "term": "框架",
+          "explanation": "搭软件用的半成品骨架",
+          "inProject": "在「skills」这张卡里，它出现在「没有成熟的框架和模板，需要开发者自己搭建开发环境」，指的是搭软件用的半成品骨架。",
+          "impact": "不懂它，读「没有成熟的框架和模板，需要开发者自己搭建开发环境」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "依赖",
+          "explanation": "程序运行前必须先装好的其他软件",
+          "inProject": "在「skills」这张卡里，它出现在「安装项目所依赖的 Node.js 包」，指的是程序运行前必须先装好的其他软件。",
+          "impact": "不懂它，读「安装项目所依赖的 Node.js 包」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "npm",
+          "explanation": "Node.js 生态里安装和管理软件包的命令行工具",
+          "inProject": "在「skills」这张卡里，它属于项目用到的技术背景，指的是 Node.js 生态里安装和管理软件包的命令行工具。",
+          "impact": "不懂它，卡片里的技术背景会接不上，但不影响照着步骤操作。"
+        },
+        {
+          "term": "AI",
+          "explanation": "人工智能，让电脑模拟人做判断和创作的技术",
+          "inProject": "在「skills」这张卡里，它出现在「已经在用 AI 编程助手、想让它更靠谱的开发者」，指的是人工智能，让电脑模拟人做判断和创作的技术。",
+          "impact": "不懂它，读「已经在用 AI 编程助手、想让它更靠谱的开发者」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "Node.js",
+          "explanation": "让 JavaScript 能在电脑上直接运行的环境",
+          "inProject": "在「skills」这张卡里，它出现在「安装项目所依赖的 Node.js 包」，指的是让 JavaScript 能在电脑上直接运行的环境。",
+          "impact": "不懂它，读「安装项目所依赖的 Node.js 包」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "技能",
+          "explanation": "写给 AI 助手照着执行的一套做法说明",
+          "inProject": "在「skills」这张卡里，它出现在「你可以按需挑技能，不必整套照搬」，指的是写给 AI 助手照着执行的一套做法说明。",
+          "impact": "不懂它，读「你可以按需挑技能，不必整套照搬」这句时会卡住，也看不懂作者为什么这么建议。"
+        }
+      ],
+      "tags": [
+        "能直接用"
+      ],
+      "what": "这是一套给 AI 编程助手用的[[技能]]包，作者把日常写代码的方法整理成了可复用的说明。",
+      "canDo": "把技能装进助手后，它会按作者的习惯做需求分析、写代码和自测。它强调真实工程，不鼓励只图快的花架子。你可以按需挑技能，不必整套照搬。",
+      "audience": "已经在用 AI 编程助手、想让它更靠谱的开发者。",
+      "difficultyNote": "技能本身是文字说明，难点在接进自己的助手并调好。",
+      "difficultyConfig": "无明显配置门槛。",
+      "difficultyInstall": "克隆仓库，用 [[npm]] 装好[[依赖]]，再把技能目录接到助手里。"
+    }
+  },
+  {
+    "full_name": "awesome-selfhosted/awesome-selfhosted",
+    "description": "A list of Free Software network services and web applications which can be hosted on your own servers",
+    "stars": 346897,
+    "language": "none",
+    "readme_excerpt": "Self-hosting is the practice of hosting and managing applications on your own server(s) instead of consuming from [SaaSS](https://www.gnu.org/philosophy/who-does-that-server-really-serve.html) providers. This is a list of [Free](https://en.wikipedia.org/wiki/Free_software) Software [network…",
+    "fetched_at": "2026-12-17T01:01:00.298Z",
+    "heat": 5,
+    "difficulty": 3,
+    "translation": {
+      "purpose": "汇总能装在自己服务器上的免费软件",
+      "strengths": [
+        "数据完全掌握在自己手里，不用担心服务商倒闭、涨价或滥用隐私",
+        "想用什么功能自己挑，不被厂商锁定的套餐和限制绑手绑脚",
+        "长期来看省下订阅费，老电脑、闲置服务器都能派上用场"
+      ],
+      "pitfalls": [
+        "得自己搞定服务器、域名、HTTPS 证书、备份和监控，门槛比直接注册账号高得多",
+        "出故障没客服，半夜宕机得自己爬起来修，维护成本全靠个人时间填",
+        "家庭宽带没公网 IP 或上传带宽小，外网访问慢、易被封，得折腾内网穿透或云服务器"
+      ],
+      "install": [
+        {
+          "text": "打开 https://github.com/awesome-selfhosted/awesome-selfhosted",
+          "explanation": "进入项目主页，查看分类目录和项目简介"
+        },
+        {
+          "text": "按需求在列表里筛选想自建的服务（如 Nextcloud、Jellyfin、Vaultwarden）",
+          "explanation": "根据功能分类或关键词找到合适的开源软件"
+        },
+        {
+          "text": "点进对应软件的 GitHub/Docker Hub 页面，按其官方文档部署",
+          "explanation": "每个软件安装方式不同，通常用 Docker Compose 或二进制直接跑"
+        },
+        {
+          "text": "配置反向代理（Nginx/Caddy/Traefik）+ 域名 + TLS 证书",
+          "explanation": "把内网端口映射到公网域名，启用 HTTPS 保证安全访问"
+        },
+        {
+          "text": "设置自动备份、日志轮转、监控告警（Uptime Kuma / Prometheus + Grafana）",
+          "explanation": "防止数据丢失、及时发现服务挂掉，完成生产级养护闭环"
+        }
+      ],
+      "terms": [
+        {
+          "term": "Docker Compose",
+          "explanation": "用一个 YAML 文件定义多个容器的启动参数、网络、存储，一条命令全拉起来",
+          "inProject": "在「awesome-selfhosted」这张卡里，它出现在「每个软件安装方式不同，通常用 Docker Compose 或二进制直接跑」，指的是用一个 YAML 文件定义多个容器的启动参数、网络、存储，一条命令全拉起来。",
+          "impact": "不懂它，读「每个软件安装方式不同，通常用 Docker Compose 或二进制直接跑」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "反向代理",
+          "explanation": "把外部请求转发给内网不同端口的服务，统一管理域名、HTTPS、负载均衡",
+          "inProject": "在「awesome-selfhosted」这张卡里，它属于项目用到的技术背景，指的是把外部请求转发给内网不同端口的服务，统一管理域名、HTTPS、负载均衡。",
+          "impact": "不懂它，卡片里的技术背景会接不上，但不影响照着步骤操作。"
+        },
+        {
+          "term": "TLS 证书",
+          "explanation": "给网站加密身份证，浏览器信任后地址栏显示小锁头，防止数据被窃听篡改",
+          "inProject": "在「awesome-selfhosted」这张卡里，它属于项目用到的技术背景，指的是给网站加密身份证，浏览器信任后地址栏显示小锁头，防止数据被窃听篡改。",
+          "impact": "不懂它，卡片里的技术背景会接不上，但不影响照着步骤操作。"
+        },
+        {
+          "term": "内网穿透",
+          "explanation": "没有公网 IP 时，借助中转服务器把内网服务暴露到公网访问",
+          "inProject": "在「awesome-selfhosted」这张卡里，它出现在「家庭宽带没公网 IP 或上传带宽小，外网访问慢、易被封，得折腾内网穿透或云服务器」，指的是没有公网 IP 时，借助中转服务器把内网服务暴露到公网访问。",
+          "impact": "不懂它，读「家庭宽带没公网 IP 或上传带宽小，外网访问慢、易被封，得折腾内网穿透或云服务器」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "Uptime Kuma",
+          "explanation": "开源的服务在线率监控面板，挂了能发微信/Telegram/邮件报警",
+          "inProject": "在「awesome-selfhosted」这张卡里，它属于项目用到的技术背景，指的是开源的服务在线率监控面板，挂了能发微信/Telegram/邮件报警。",
+          "impact": "不懂它，卡片里的技术背景会接不上，但不影响照着步骤操作。"
+        },
+        {
+          "term": "Prometheus + Grafana",
+          "explanation": "Prometheus 抓指标存时序库，Grafana 画仪表盘，组合成可视化监控栈",
+          "inProject": "在「awesome-selfhosted」这张卡里，它属于项目用到的技术背景，指的是 Prometheus 抓指标存时序库，Grafana 画仪表盘，组合成可视化监控栈。",
+          "impact": "不懂它，卡片里的技术背景会接不上，但不影响照着步骤操作。"
+        },
+        {
+          "term": "部署",
+          "explanation": "把软件装到能长期运行的地方",
+          "inProject": "在「awesome-selfhosted」这张卡里，它出现在「完全新手会被部署步骤劝退」，指的是把软件装到能长期运行的地方。",
+          "impact": "不懂它，读「完全新手会被部署步骤劝退」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "服务器",
+          "explanation": "一直开机为别人提供服务的电脑",
+          "inProject": "在「awesome-selfhosted」这张卡里，它出现在「老电脑和闲置服务器也能派上用场」，指的是一直开机为别人提供服务的电脑。",
+          "impact": "不懂它，读「老电脑和闲置服务器也能派上用场」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "IP",
+          "explanation": "网络地址",
+          "inProject": "在「awesome-selfhosted」这张卡里，它出现在「家庭宽带没公网 IP 或上传带宽小，外网访问慢、易被封，得折腾内网穿透或云服务器」，指的是网络地址。",
+          "impact": "不懂它，读「家庭宽带没公网 IP 或上传带宽小，外网访问慢、易被封，得折腾内网穿透或云服务器」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "域名",
+          "explanation": "网站在互联网上的门牌号，比如 example.com",
+          "inProject": "在「awesome-selfhosted」这张卡里，它出现在「把内网端口映射到公网域名，启用 HTTPS 保证安全访问」，指的是网站在互联网上的门牌号，比如 example.com。",
+          "impact": "不懂它，读「把内网端口映射到公网域名，启用 HTTPS 保证安全访问」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "HTTPS",
+          "explanation": "给网页访问加密的协议，地址栏会显示小锁",
+          "inProject": "在「awesome-selfhosted」这张卡里，它出现在「把内网端口映射到公网域名，启用 HTTPS 保证安全访问」，指的是给网页访问加密的协议，地址栏会显示小锁。",
+          "impact": "不懂它，读「把内网端口映射到公网域名，启用 HTTPS 保证安全访问」这句时会卡住，也看不懂作者为什么这么建议。"
+        }
+      ],
+      "tags": [
+        "能直接用"
+      ],
+      "what": "这是一份可以装在自己[[服务器]]上的免费软件清单，覆盖网盘、影音、密码管理等。",
+      "canDo": "想摆脱订阅制，可以照着清单挑软件自建服务。数据留在自己手里，不怕服务商涨价或关停。老电脑和闲置服务器也能派上用场。",
+      "audience": "有一点运维经验、在意数据主权的人；完全新手会被部署步骤劝退。",
+      "difficultyNote": "挑软件不难，难在服务器、[[域名]]、证书和备份这些运维活。",
+      "difficultyConfig": "需要一台服务器或常开的电脑，公网访问还要看宽带上行。",
+      "difficultyInstall": "按清单选软件，照官方文档用 [[Docker Compose]] 等方式部署，再配[[反向代理]]和[[TLS 证书]]；步骤多，建议先拿一个服务练手。"
+    }
+  },
+  {
+    "full_name": "obra/superpowers",
+    "description": "An agentic skills framework & software development methodology that works.",
+    "stars": 339214,
+    "language": "Shell",
+    "readme_excerpt": "Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them. - [How it works](#how-it-works) - [Commercial Services](#commercial-services) - [Getting…",
+    "fetched_at": "2026-12-17T01:01:00.298Z",
+    "heat": 5,
+    "difficulty": 2,
+    "translation": {
+      "purpose": "给写代码的智能助手一套完整的开发流程",
+      "strengths": [
+        "把开发步骤拆成可复用的技能，照着做就行",
+        "让写代码的助手按固定流程干活，结果更稳"
+      ],
+      "pitfalls": [
+        "要先装好支持技能的编程助手",
+        "需要花点时间理解它的流程"
+      ],
+      "install": [
+        {
+          "text": "安装 AI 编程助手",
+          "explanation": "准备一个支持技能插件的助手"
+        },
+        {
+          "text": "导入技能目录",
+          "explanation": "把项目里的技能放进助手的技能文件夹"
+        },
+        {
+          "text": "按流程开工",
+          "explanation": "让助手按技能里的步骤完成任务"
+        }
+      ],
+      "terms": [
+        {
+          "term": "AI",
+          "explanation": "人工智能",
+          "inProject": "在「superpowers」这张卡里，它出现在「已经在用 AI 写代码、想把流程规范起来的开发者」，指的是人工智能。",
+          "impact": "不懂它，读「已经在用 AI 写代码、想把流程规范起来的开发者」这句时会卡住，也看不懂作者为什么这么建议。"
+        },
+        {
+          "term": "技能",
+          "explanation": "预先写好、可反复使用的工作方法",
+          "inProject": "在「superpowers」这张卡里，它出现在「要先装好支持技能的编程助手」，指的是预先写好、可反复使用的工作方法。",
+          "impact": "不懂它，读「要先装好支持技能的编程助手」这句时会卡住，也看不懂作者为什么这么建议。"
+        }
+      ],
+      "tags": [
+        "能直接用"
+      ],
+      "what": "这是一套给 AI 编程助手用的开发流程，把做法拆成可复用的[[技能]]。",
+      "canDo": "装好后助手会按固定步骤推进：先想清楚再写代码，写完自测。流程可以复用到不同项目上，比随口让 AI 写代码更稳。",
+      "audience": "已经在用 AI 写代码、想把流程规范起来的开发者。",
+      "difficultyNote": "流程本身不难，难在先有一个支持技能的助手，并愿意照流程走。",
+      "difficultyConfig": "无明显配置门槛。",
+      "difficultyInstall": "先装好支持技能的 AI 编程助手，导入技能目录，再按流程开工。"
+    }
+  },
+  {
+    "full_name": "affaan-m/ECC",
+    "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+    "stars": 323952,
+    "language": "JavaScript",
+    "readme_excerpt": "Language: English | Português (Brasil) | 简体中文 | 繁體中文 | 日本語 | Türkçe | Tiếng Việt | Deutsch | Español | Polski | Italiano Use the [guided setup](#install-ecc) or [native plugin commands](#claude-code-details). Both install the same `ecc@ecc` plugin. Choose one and do not stack a full manual Claude…",
+    "fetched_at": "2026-12-17T01:01:00.298Z",
+    "heat": 5,
+    "difficulty": 2,
+    "translation": {
+      "purpose": "优化智能编程助手性能的插件系统",
+      "strengths": [
+        "支持多种主流编程助手，配置简单。",
+        "提供技能、记忆和安全增强功能。",
+        "安装方式灵活，适合不同使用习惯。"
+      ],
+      "pitfalls": [
+        "需要先安装对应的编程助手才能使用。",
+        "插件更新可能导致兼容性问题。",
+        "部分高级功能需要较深配置知识。"
+      ],
+      "install": [
+        {
+          "text": "运行引导安装命令",
+          "explanation": "在终端执行项目提供的自动安装脚本"
+        },
+        {
+          "text": "在编程助手中执行插件安装命令",
+          "explanation": "使用助手自带的插件管理功能安装同一插件"
+        }
+      ],
+      "terms": [
+        {
+          "term": "插件",
+          "explanation": "给主程序添加新功能的小型软件模块"
+        },
+        {
+          "term": "编程助手",
+          "explanation": "帮助写代码、改代码的智能工具"
+        },
+        {
+          "term": "引导安装",
+          "explanation": "按提示一步步完成的自动化安装过程"
+        },
+        {
+          "term": "兼容性",
+          "explanation": "不同版本或不同工具能否正常配合工作"
+        },
+        {
+          "term": "配置",
+          "explanation": "设置软件运行参数以适应个人需求"
+        }
+      ],
+      "tags": [
+        "能直接用"
+      ],
+      "what": "为主流编程助手提升性能的插件系统",
+      "canDo": "它能让 Claude Code、Codex、Opencode、Cursor 等助手运行更快、更稳定。提供技能、记忆和安全增强，帮你更高效地完成编程任务。安装后即可在助手里直接使用，无需额外配置。",
+      "audience": "使用上述编程助手、想提升助手表现的开发者",
+      "difficultyNote": "主要难点在于需先安装对应助手并授权插件权限",
+      "difficultyConfig": "普通电脑即可；需已安装目标编程助手并具备其账号权限",
+      "difficultyInstall": "提供终端一键脚本或助手内插件命令两种方式，按提示运行即可，无需编译"
+    },
+    "translation_fields_pending": true
+  }
+]

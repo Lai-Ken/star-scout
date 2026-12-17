@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Star Scout — 项目速览</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Star Scout</h1>
+    <p class="subtitle">每日自动检索 GitHub 项目，一键生成四块解读</p>
+    <p id="updateStatus" class="update-status">上次更新：未知 · 下次自动更新：未知</p>
+    <div id="syncHint" class="sync-hint" hidden></div>
+    <button id="refreshBtn" class="refresh-btn">刷新</button>
+  </header>
+
+  <main>
+    <div id="viewSwitch" class="view-switch" role="tablist" aria-label="视图切换">
+      <button type="button" class="view-tab active" data-view="cards" role="tab" aria-selected="true">卡片流</button>
+      <button type="button" class="view-tab" data-view="overview" role="tab" aria-selected="false">项目总览</button>
+    </div>
+    <div id="cardGrid" class="card-grid"></div>
+    <div id="overviewWrap" class="overview-wrap" hidden>
+      <div class="table-scroll">
+        <table id="overviewTable" class="overview-table">
+          <thead id="overviewHead"></thead>
+          <tbody id="overviewBody"></tbody>
+        </table>
+      </div>
+    </div>
+    <div id="noData" class="no-data">点击"刷新"开始</div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
